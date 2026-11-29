@@ -56576,3 +56576,25 @@ https://job-boards.greenhouse.io/trueanomalyinc/jobs/5302532007	2026-11-28
 https://www.zipline.com/open-roles/8201817003?gh_jid=8201817003	2026-11-28
 https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003	2026-11-28
 https://helsing.ai/jobs/5015993101?gh_jid=5015993101	2026-11-28
+https://boards-api.greenhouse.io/v1/boards/anthropic/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Anthropic	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/trueanomalyinc/jobs	2026-11-29	scout-2026-11-29	(board sweep)	True Anomaly	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/scaleai/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Scale AI	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/fivetran/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Fivetran	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/chainguard/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Chainguard	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/samsara/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Samsara	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/databricks/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Databricks	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/glean/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Glean	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/celonis/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Celonis	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/contentful/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Contentful	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/ziplineinc/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Zipline	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/helsing/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Helsing	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Anduril	confirmed-no-new
+https://boards-api.greenhouse.io/v1/boards/dagsterlabs/jobs	2026-11-29	scout-2026-11-29	(board sweep)	Dagster	dead-board-empty
+https://jobs.ashbyhq.com/confluent	2026-11-29	scout-2026-11-29	(board sweep)	Confluent	dead-acquired-ibm
+https://jobs.ashbyhq.com/replicate	2026-11-29	scout-2026-11-29	(board sweep)	Replicate	dead-acquired-cloudflare
+https://jobs.lever.co/shieldai	2026-11-29	scout-2026-11-29	(board sweep)	Shield AI	zero-open-positions
+https://www.netflix.com/jobs	2026-11-29	scout-2026-11-29	(websearch)	Netflix	confirmed-no-new
+https://careers.snowflake.com	2026-11-29	scout-2026-11-29	(websearch)	Snowflake	on-site-only-or-410
+https://api.ashbyhq.com/posting-api/job-board/modal	2026-11-29	scout-2026-11-29	(ashby-api)	Modal	no-remote-match
+https://api.ashbyhq.com/posting-api/job-board/motherduck	2026-11-29	scout-2026-11-29	(ashby-api)	MotherDuck	no-match
+https://api.ashbyhq.com/posting-api/job-board/ramp	2026-11-29	scout-2026-11-29	(ashby-api)	Ramp	no-match

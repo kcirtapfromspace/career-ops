@@ -833,7 +833,7 @@ tracked_companies:
   - name: Dagster
     careers_url: https://job-boards.greenhouse.io/dagsterlabs
     api: https://boards-api.greenhouse.io/v1/boards/dagsterlabs/jobs
-    notes: "Remote/NYC/SF/Minneapolis. Data orchestration. Patrick uses Argo/Airflow at scale. Direct domain fit."
+    notes: "Remote/NYC/SF/Minneapolis. Data orchestration. Patrick uses Argo/Airflow at scale. Direct domain fit. ⚠️ API returning 0 jobs since ~Nov 2026 (Prefect merger confirmed). Board may have migrated ATS. Check quarterly."
     enabled: true
 
   - name: dbt Labs
@@ -865,8 +865,8 @@ tracked_companies:
     careers_url: https://jobs.ashbyhq.com/replicate
     scan_method: websearch
     scan_query: 'site:jobs.ashbyhq.com/replicate'
-    notes: "SF/Remote. ML model deployment platform. Infra for running models."
-    enabled: true
+    notes: "ACQUIRED by Cloudflare (November 2025). Careers redirect to cloudflare.com. Disabled 2026-11-29."
+    enabled: false
 
   - name: Fly.io
     careers_url: https://jobs.ashbyhq.com/fly.io
@@ -926,7 +926,7 @@ tracked_companies:
 
   - name: Shield AI
     careers_url: https://jobs.lever.co/shieldai
-    notes: "San Diego/Remote. Autonomous drones for defense. AI + hardware moat. Moved from Greenhouse to Lever (2026-04-25)."
+    notes: "San Diego/Remote. Autonomous drones for defense. AI + hardware moat. Moved from Greenhouse to Lever (2026-04-25). ⚠️ 0 open positions as of 2026-11-29 — monitor for future postings."
     enabled: true
 
   - name: Skydio
@@ -1053,8 +1053,8 @@ tracked_companies:
     careers_url: https://jobs.ashbyhq.com/confluent
     scan_method: websearch
     scan_query: 'site:jobs.ashbyhq.com/confluent "Staff" OR "Senior" "Engineer" OR "Manager"'
-    notes: "Remote. The Kafka company. Patrick uses Kafka daily. Direct fit. Migrated from Greenhouse to Ashby (2026-04-22)."
-    enabled: true
+    notes: "ACQUIRED by IBM ($11B, March 17, 2026). Careers redirect to ibm.com. Patrick uses Kafka daily — now IBM. Disabled 2026-11-29."
+    enabled: false
 
   - name: Snowflake
     careers_url: https://careers.snowflake.com/us/en
