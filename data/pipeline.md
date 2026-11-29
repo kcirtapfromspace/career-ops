@@ -9436,3 +9436,48 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/fivetran/jobs/8007245003 <!-- Fivetran: Staff Product Manager, Databases @ Remote, United States -->
 - [ ] https://job-boards.greenhouse.io/fivetran/jobs/8034257003 <!-- Fivetran: Staff Software Engineer @ Remote, New York, United States -->
 - [ ] https://job-boards.greenhouse.io/nuro/jobs/6810051 <!-- Nuro: Software Engineer, Performance @ Mountain View, California -->
+
+- https://job-boards.greenhouse.io/anthropic/jobs/5454535008 | Anthropic — Community Engagement Manager, Data Centers (Indiana & Kentucky) | Remote-Friendly, United States | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5452691008 | Anthropic — Community Engagement Manager, Data Centers (Louisiana) | Remote-Friendly, United States | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5454315008 | Anthropic — Community Engagement Manager, Data Centers (Montana & Utah) | Remote-Friendly, United States | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5486907008 | Anthropic — Community Engagement Manager, Data Centres (Canada) | Alberta, CAN | Remote-Friendly, Canada | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5494120008 | Anthropic — Engineering Manager, Cybersecurity Products | San Francisco, CA | New York City, NY | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5369102008 | Anthropic — Engineering Manager, Labs | San Francisco, CA | New York City, NY | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5490978008 | Anthropic — Principal Engineer Capacity/Compute | Seattle, WA | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5490974008 | Anthropic — Principal Engineer Capacity/Compute | San Francisco, CA | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5477753008 | Anthropic — Principal Engineer, Privacy | London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5467083008 | Anthropic — Senior Engineer, Bioinformatics | San Francisco, CA | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/anthropic/jobs/5309917008 | Anthropic — Staff Engineer, Datacenter Server Lifecycle | Sydney, Australia | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5256907007?gh_jid=5256907007 | Anduril — Engineering Lead, C-UAS Army Program | Irvine, California, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5282396007?gh_jid=5282396007 | Anduril — Engineering Lead, Vehicle Software  | Melbourne, Victoria, Australia | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007 | Anduril — Flight Software Engineer | Atlanta, Georgia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007 | Anduril — Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Washington, District of Columbia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5211164007?gh_jid=5211164007 | Anduril — Infra Software Engineer, Agentic Runtime | Costa Mesa, California, United States; Washington, District of Columbia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5282155007?gh_jid=5282155007 | Anduril — Infrastructure Engineer, Space | Costa Mesa, California, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5296197007?gh_jid=5296197007 | Anduril — Mission Software Engineer | Waltham, Massachusetts, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5295391007?gh_jid=5295391007 | Anduril — Mission Software Engineer - Vehicle Software | Melbourne, Victoria, Australia | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5295936007?gh_jid=5295936007 | Anduril — Platform Engineer | Washington, District of Columbia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5295246007?gh_jid=5295246007 | Anduril — Platform Engineer | Costa Mesa, California, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5295058007?gh_jid=5295058007 | Anduril — Product Data Engineer | Ashville, Ohio, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5303391007?gh_jid=5303391007 | Anduril — Product Engineering Lead | Waltham, Massachusetts, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5123976007?gh_jid=5123976007 | Anduril — Senior AI Infrastructure Engineer | Boston, Massachusetts, United States; Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5241683007?gh_jid=5241683007 | Anduril — Senior Cyber Software Engineer | Irvine, California, United States; Washington, District of Columbia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5177887007?gh_jid=5177887007 | Anduril — Senior Engineer, Edge-Cloud Reliability | Reston, Virginia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5302016007?gh_jid=5302016007 | Anduril — Senior Full Stack Software Engineer, Intelligence Systems  | Reston, Virginia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5296200007?gh_jid=5296200007 | Anduril — Senior Mission Software Engineer | Waltham, Massachusetts, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5215086007?gh_jid=5215086007 | Anduril — Senior Software Engineer, Maritime Enabling Technology | Quincy, Massachusetts, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007 | Anduril — Software Engineer - Command and Control A600 | Atlanta, Georgia, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5247292007?gh_jid=5247292007 | Anduril — Software Engineer, Robotics Data Foundation (Cloud) | Boston, Massachusetts, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5119948007?gh_jid=5119948007 | Anduril — Staff Mission Software Engineer, Undersea Reconnaissance & Strike | Quincy, Massachusetts, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5308703007?gh_jid=5308703007 | Anduril — Staff Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | discovered: 2026-11-29
+- https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007 | Anduril — Staff Software Engineer | Sydney, New South Wales, Australia | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/trueanomalyinc/jobs/5309645007 | True Anomaly — Engineering Manager, Application Security | Denver, CO; Long Beach, CA | discovered: 2026-11-29
+- https://www.fivetran.com/careers/job?gh_jid=8201086003 | Fivetran — GRC Staff Engineer | Denver, Colorado, United States, AMER | discovered: 2026-11-29
+- https://www.fivetran.com/careers/job?gh_jid=8075800003 | Fivetran — GRC Staff Engineer | Oakland, California, United States | discovered: 2026-11-29
+- https://www.fivetran.com/careers/job?gh_jid=8017412003 | Fivetran — Manager Software Engineering | Oakland, California, United States, AMER | discovered: 2026-11-29
+- https://www.fivetran.com/careers/job?gh_jid=8007245003 | Fivetran — Staff Product Manager, Databases | Remote, Any, United States, AMER | discovered: 2026-11-29
+- https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814 | Samsara — Software Engineer II | Remote - Canada | discovered: 2026-11-29
+- https://www.samsara.com/company/careers/roles/8412863?gh_jid=8412863 | Samsara — Sr. Software Engineer I | Remote - Canada | discovered: 2026-11-29
+- https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003 | Zipline — Sr. Client Platform Engineer | South San Francisco, California, USA | discovered: 2026-11-29
+- https://www.zipline.com/open-roles/8207431003?gh_jid=8207431003 | Zipline — Technical Program Manager, Engineering, Long Range Platform  | South San Francisco, California, USA | discovered: 2026-11-29
+- https://job-boards.greenhouse.io/planetlabs/jobs/8396492 | Planet Labs — Senior Software Engineer, Platform | Canada, Remote | discovered: 2026-11-29
