@@ -38,6 +38,17 @@
 <!-- Scout: 2026-11-25 automated — 2 new matches (35+ companies: Greenhouse API + OpenAI WebSearch + Temporal confirmed no-new). OpenAI EM Core Experimentation Seattle ($510K-$536K, 4.0/5 — Statsig platform team) + Anthropic EM Cybersecurity Products SF/NYC (3.5/5). Market quiet 9th consecutive day. Dead boards: Dagster (empty/Prefect merger confirmed), Confluent Ashby (404). All prior pipeline items confirmed still open. See reports/scout-2026-11-25.md. -->
 
 
+<!-- Scout: 2026-11-30 quickcheck #2 — 3 new matches (36 companies: Greenhouse API only). Vercel: Security SWE Detection & Response (Remote-US, 3.0/5). Fivetran: Staff SWE Backend (Oakland CA not remote, 3.5/5). Nuro: MLE Sensor Simulation (Mountain View, 3.5/5). Anduril timed out. GetYourGuide + Dagster: 0 jobs (empty boards). Total: 5,616 jobs fetched across 35 companies. -->
+
+## 2026-11-30 — Quickcheck #2 (3 new matches)
+
+### Other Matches (3.0–3.9)
+
+- [ ] 2026-11-30 | **Vercel** | Security Software Engineer, Detection & Response | Remote (US) | Score: 3.0 | https://job-boards.greenhouse.io/vercel/jobs/6273062004 <!-- Security SWE at Vercel. Remote-US. Detection/response focus is a detour from data platform archetype but Vercel is a strong platform company. Worth a quick look. -->
+- [ ] 2026-11-30 | **Fivetran** | Staff Software Engineer, Backend | Oakland, CA (not remote) | Score: 3.5 | https://www.fivetran.com/careers/job?gh_jid=8208924003 <!-- Staff SWE Backend at Fivetran — excellent company fit (Patrick uses Fivetran in stack). Oakland office only, not Denver/Remote. Requires Bay Area relocation unless negotiated. -->
+- [ ] 2026-11-30 | **Nuro** | Machine Learning Engineer, Sensor Simulation | Mountain View, CA | Score: 3.5 | https://nuro.ai/careersitem?gh_jid=8430558 <!-- MLE at Nuro (autonomous delivery, hardware moat). Sensor simulation is narrow ML niche. Mountain View on-site. Good comp band but requires relocation. -->
+
+---
 ## 2026-11-30 — Scout Scan (1 new match)
 
 ### ★ Top Pick (4.0+)
