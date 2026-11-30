@@ -1,4 +1,5 @@
 # Pipeline — Pending Offers
+<!-- Scout: 2026-11-30 full scan — 1 new match (50+ companies: Greenhouse API + Ashby API + WebSearch). Quiet streak broken. Recovery: Samsara Sr. Manager, Agents (8374913, Remote-US, 4.0/5) was incorrectly skipped_title on Nov 27 scan — "Sr. Manager, Agents" lacked exact "Engineering Manager" phrase. Manual review confirms EM archetype fit. See reports/scout-2026-11-30.md. Backlog: Databricks FDE CO (4.5/5) + 3x Temporal Staff SWE (4.0-4.3/5) + Fivetran EM Denver (4.1/5) + 2x Samsara EM (4.0/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-29 full scan — 0 new matches (40+ companies: Greenhouse API + Ashby API + WebSearch). Market quiet 12th consecutive day. M&A discoveries: Confluent→IBM ($11B, March 2026), Replicate→Cloudflare (Nov 2025) — both portals disabled. Shield AI: 0 open positions. Dagster: empty board ongoing. All candidate matches confirmed previously discovered. See reports/scout-2026-11-29.md. Backlog: Databricks FDE CO (4.5/5) + 2x Temporal Staff SWE (4.1-4.3/5) + Fivetran EM Denver (4.1/5) + Samsara Mgr Infra (4.0/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-28 quickcheck — 0 new matches (36 companies: Greenhouse API only). 8229 total jobs fetched. Dead boards: none. Market quiet. -->
 <!-- Scout: 2026-11-27 automated — 2 new matches (25+ companies: Greenhouse API + OpenAI/Netflix/Temporal WebSearch). OpenAI: SWE Security Observability (Remote 3.0/5) + Learning Systems DE NYC (3.3/5 - remote TBD). Market very quiet — 11th consecutive day. Dead boards: Dagster (empty/Prefect merger), Confluent Ashby (404). Backlog: Databricks FDE CO (4.5/5) + Temporal 3x Staff SWE + Anthropic Principal Compute still unactioned. See reports/scout-2026-11-27.md. -->
@@ -36,6 +37,14 @@
 <!-- Scout: 2026-10-28 quickcheck — 1 new match (42 companies: Greenhouse API only). Anthropic Staff+ SWE Deployment (Remote-Friendly/SF/Seattle). API errors: Temporal, RunPod, Black Forest Labs, Wayve, Aurora, Clickhouse (404). -->
 <!-- Scout: 2026-11-25 automated — 2 new matches (35+ companies: Greenhouse API + OpenAI WebSearch + Temporal confirmed no-new). OpenAI EM Core Experimentation Seattle ($510K-$536K, 4.0/5 — Statsig platform team) + Anthropic EM Cybersecurity Products SF/NYC (3.5/5). Market quiet 9th consecutive day. Dead boards: Dagster (empty/Prefect merger confirmed), Confluent Ashby (404). All prior pipeline items confirmed still open. See reports/scout-2026-11-25.md. -->
 
+
+## 2026-11-30 — Scout Scan (1 new match)
+
+### ★ Top Pick (4.0+)
+
+- [ ] 2026-11-30 | **Samsara** | Sr. Manager, Agents | Remote (US) | Score: 4.0 | https://job-boards.greenhouse.io/samsara/jobs/8374913 <!-- Leads ~10 engineers on Samsara Assistant + Agent Studio. 10yr SWE + 5yr EM req. $162K-$290K base. EM archetype fit. First seen Nov 27 but incorrectly filtered by scanner (title lacked "Engineering Manager" phrase). -->
+
+---
 
 ## 2026-11-27 — Scout Scan (2 new matches)
 
