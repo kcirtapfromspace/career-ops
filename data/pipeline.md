@@ -38,8 +38,16 @@
 <!-- Scout: 2026-11-25 automated — 2 new matches (35+ companies: Greenhouse API + OpenAI WebSearch + Temporal confirmed no-new). OpenAI EM Core Experimentation Seattle ($510K-$536K, 4.0/5 — Statsig platform team) + Anthropic EM Cybersecurity Products SF/NYC (3.5/5). Market quiet 9th consecutive day. Dead boards: Dagster (empty/Prefect merger confirmed), Confluent Ashby (404). All prior pipeline items confirmed still open. See reports/scout-2026-11-25.md. -->
 
 
+<!-- Scout: 2026-12-01 full scan — 1 new match (40+ companies: Greenhouse API + WebSearch). Anthropic EM Engineering Trust (5492812008, SF/NYC 3.7/5) — genuinely new, not in prior history. Market quiet. All major pipeline items confirmed still open. See reports/scout-2026-12-01.md. Backlog: Samsara Sr Mgr Agents (4.0/5) + Chainguard EM AI CICD (4.3/5) + 5x Temporal Staff SWE (4.0-4.5/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-30 quickcheck #2 — 3 new matches (36 companies: Greenhouse API only). Vercel: Security SWE Detection & Response (Remote-US, 3.0/5). Fivetran: Staff SWE Backend (Oakland CA not remote, 3.5/5). Nuro: MLE Sensor Simulation (Mountain View, 3.5/5). Anduril timed out. GetYourGuide + Dagster: 0 jobs (empty boards). Total: 5,616 jobs fetched across 35 companies. -->
 
+## 2026-12-01 — Scout Scan (1 new match)
+
+### Other Matches (3.5–3.9)
+
+- [ ] 2026-12-01 | **Anthropic** | Engineering Manager, Engineering Trust | San Francisco, CA / New York City, NY | Score: 3.7 | https://job-boards.greenhouse.io/anthropic/jobs/5492812008 <!-- New EM role (genuinely new, not in prior history). Leads team ensuring Anthropic engineering systems maintain trust/integrity/safety constraints. EM archetype fit. SF/NYC only — no remote, no Denver. Dream company flag but location limits appeal vs. comp target. Verify if remote is considered before applying. -->
+
+---
 ## 2026-11-30 — Quickcheck #2 (3 new matches)
 
 ### Other Matches (3.0–3.9)
