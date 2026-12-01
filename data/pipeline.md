@@ -9509,3 +9509,6 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003 | Zipline — Sr. Client Platform Engineer | South San Francisco, California, USA | discovered: 2026-11-29
 - https://www.zipline.com/open-roles/8207431003?gh_jid=8207431003 | Zipline — Technical Program Manager, Engineering, Long Range Platform  | South San Francisco, California, USA | discovered: 2026-11-29
 - https://job-boards.greenhouse.io/planetlabs/jobs/8396492 | Planet Labs — Senior Software Engineer, Platform | Canada, Remote | discovered: 2026-11-29
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007 <!-- Anduril: Senior Software Engineer, Video | Seattle, Washington, United States | scout 2026-12-01 -->
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems | United States, Remote | scout 2026-12-01 -->
