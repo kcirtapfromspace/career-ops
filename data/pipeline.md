@@ -9528,3 +9528,59 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007 <!-- Anduril: Senior Software Engineer, Video | Seattle, Washington, United States | scout 2026-12-01 -->
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems | United States, Remote | scout 2026-12-01 -->
 - https://job-boards.greenhouse.io/scaleai/jobs/4758377005 <!-- company: Scale AI | title: Senior Quality Software Engineer, Agentic Applications | loc: San Francisco, CA -->
+
+<!-- scout-quickcheck 2026-12-02 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5499333008 <!-- Anthropic: Staff+ Site Reliability Engineer, Fleet & Capacity | San Francisco, CA | New York City, NY | Seattle, WA | scout:greenhouse-api 2026-12-02 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5499346008 <!-- Anthropic: Staff+ Software Engineer, Cloud Billing & Cost Attribution | San Francisco, CA | New York City, NY | Seattle, WA | scout:greenhouse-api 2026-12-02 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5499340008 <!-- Anthropic: Staff+ Software Engineer, Fleet Observability & Telemetry | San Francisco, CA | New York City, NY | Seattle, WA | scout:greenhouse-api 2026-12-02 -->
+- https://careers.hellofresh.com/global/en/job/8411635?gh_jid=8411635 <!-- HelloFresh: Staff Product Backend Engineer, Behavioral Data & Experimentation Platform (all genders) | Berlin, Berlin, Germany | scout:greenhouse-api 2026-12-02 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437325 <!-- Scandit:  Senior Backend Engineer (Python) - Computer Vision Platform | Germany | scout:greenhouse-api 2026-12-02 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437374 <!-- Scandit: Senior Backend Engineer (Python) - Computer Vision Platform | Zurich | scout:greenhouse-api 2026-12-02 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437327 <!-- Scandit: Senior Backend Engineer (Python) - Computer Vision Platform | Italy | scout:greenhouse-api 2026-12-02 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437328 <!-- Scandit: Senior Backend Engineer (Python) - Computer Vision Platform | UK | scout:greenhouse-api 2026-12-02 -->
+- https://www.fivetran.com/careers/job?gh_jid=8208924003 <!-- Fivetran: Staff Software Engineer, Backend | Oakland, California, United States, AMER | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007 <!-- Samsara: Director, GTM AI Engineering | Remote - US | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693 <!-- Samsara: Manager II, Software Engineering | Remote - US | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8336436?gh_jid=8336436 <!-- Samsara: Sales Engineering Manager Select - UK&I | London, England, United Kingdom | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8375354?gh_jid=8375354 <!-- Samsara: Senior Manager, Engineering Program Management | San Francisco - SF9 | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8387002?gh_jid=8387002 <!-- Samsara: Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI) | Remote - Canada | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8364980?gh_jid=8364980 <!-- Samsara: Senior Software Engineer I | Remote - Toronto | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569 <!-- Samsara: Senior Software Engineer II  | Bengaluru - BLR1 | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814 <!-- Samsara: Software Engineer II | Remote - Canada | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645 <!-- Samsara: Software Engineer II | Remote - US | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175 <!-- Samsara: Sr. Software Engineer I | Remote - US | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8412863?gh_jid=8412863 <!-- Samsara: Sr. Software Engineer I | Remote - Canada | scout:greenhouse-api 2026-12-02 -->
+- https://www.samsara.com/company/careers/roles/8387609?gh_jid=8387609 <!-- Samsara: Sr Software Engineer I/II, Operational AI | Remote - Canada | scout:greenhouse-api 2026-12-02 -->
+- https://job-boards.greenhouse.io/chainguard/jobs/4733191006 <!-- Chainguard: Staff Software Engineer, Developer Platform | United States - Remote | scout:greenhouse-api 2026-12-02 -->
+- https://nuro.ai/careersitem?gh_jid=8430558 <!-- Nuro: Machine Learning Engineer, Sensor Simulation | Mountain View, California (HQ) | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8196248003?gh_jid=8196248003 <!-- Zipline: AI Tooling Software Engineer - Data Platform, Autonomy | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8200243003?gh_jid=8200243003 <!-- Zipline: Fulfillment Operations Specialist, North Central Region, Nigeria | North Central, Nigeria | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8201817003?gh_jid=8201817003 <!-- Zipline: Fulfillment Operations - Warehouse Operator - North Central Region, Nigeria | North Central, Nigeria | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8204030003?gh_jid=8204030003 <!-- Zipline: Senior Full Stack Software Engineer, Data | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8111582003?gh_jid=8111582003 <!-- Zipline: Senior/Staff Cloud Infrastructure Engineer | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8040735003?gh_jid=8040735003 <!-- Zipline: Software Engineer, Production Test | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003 <!-- Zipline: Sr. Client Platform Engineer | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8213448003?gh_jid=8213448003 <!-- Zipline: Staff Software Engineer - Maps & Routing | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://www.zipline.com/open-roles/8207431003?gh_jid=8207431003 <!-- Zipline: Technical Program Manager, Engineering, Long Range Platform  | South San Francisco, California, USA | scout:greenhouse-api 2026-12-02 -->
+- https://job-boards.greenhouse.io/planetlabs/jobs/8435794 <!-- Planet Labs: Software Engineer, Tasking | Berlin, Germany | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002 <!-- Databricks: Forward Deployed Software Engineering Manager | London, United Kingdom | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8936411002 <!-- Databricks: Pre-sales Field Engineering Manager (Retail & CPG) | London, United Kingdom | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8916552002 <!-- Databricks: Senior Forward Deployed Engineer (Full Stack Engineer) | London, United Kingdom | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8931033002 <!-- Databricks: Senior Software Engineer - Access Management | Bellevue, Washington | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002 <!-- Databricks: Senior Software Engineer - Backend Infrastructure | Bengaluru, India | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002 <!-- Databricks: Senior Software Engineer, Digital Employee Experience | San Francisco, California | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002 <!-- Databricks: Senior Staff Software Engineer, AI Runtime | Mountain View, California; San Francisco, California | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002 <!-- Databricks: Software Engineer (Infrastructure) | Bengaluru, India | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002 <!-- Databricks: Software Engineer, Infrastructure | Mountain View, California | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002 <!-- Databricks: Software Engineer - New Grad (2027 Start) - Aarhus | Aarhus, Denmark | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002 <!-- Databricks: Software Engineer - New Grad (2027 Start) - London | London, United Kingdom | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8870159002 <!-- Databricks: Specialist Solutions Architect - Data Engineering | Amsterdam, Netherlands | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8961261002 <!-- Databricks: Sr. Engineering Manager - Notebook Foundations | San Francisco, California | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002 <!-- Databricks: Sr Software Engineer - Agentic Applications (Full Stack) | Bengaluru, India | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002 <!-- Databricks: Sr. Software Engineer- Databricks AI | Bengaluru, India | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7477627002 <!-- Databricks: Sr. Software Engineer - Storage I/O | Amsterdam, Netherlands | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8784103002 <!-- Databricks: Sr. Specialist Solutions Architect -AI&ML Engineer | Israel | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002 <!-- Databricks: Sr. Staff Software Engineer, Agentic Applications | Mountain View, California | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002 <!-- Databricks: Staff Software Engineer- Databricks AI | Bengaluru, India | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002 <!-- Databricks: Staff Software Engineer - Storage I/O | Amsterdam, Netherlands | scout:greenhouse-api 2026-12-02 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002 <!-- Databricks: Staff Software Engineer - Threat and Abuse Defense | Mountain View, California | scout:greenhouse-api 2026-12-02 -->
