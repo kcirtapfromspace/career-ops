@@ -9527,3 +9527,4 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007 <!-- Anduril: Senior Software Engineer, Video | Seattle, Washington, United States | scout 2026-12-01 -->
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems | United States, Remote | scout 2026-12-01 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4758377005 <!-- company: Scale AI | title: Senior Quality Software Engineer, Agentic Applications | loc: San Francisco, CA -->
