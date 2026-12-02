@@ -1,4 +1,5 @@
 # Pipeline — Pending Offers
+<!-- Scout: 2026-12-02 full scan — 5 new matches (36 Greenhouse API + 4 WebSearch: Netflix, OpenAI, Temporal, Aurora). Netflix Staff DE L6 Ads (Remote-US $510K-820K 3.7/5) + Netflix EM Content Data Foundations (Los Gatos $436K-710K 3.9/5) + 3x OpenAI EM roles (SF 3.4-3.5/5). No matches ≥4.0. Market quiet 15th consecutive day but Netflix+OpenAI activity resumed. Temporal Greenhouse board confirmed still 404. See reports/scout-2026-12-02.md. Backlog: Samsara Sr Mgr Agents (4.0/5) + Chainguard EM AI CICD (4.3/5) + 5x Temporal Staff SWE (4.0-4.5/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-30 full scan — 1 new match (50+ companies: Greenhouse API + Ashby API + WebSearch). Quiet streak broken. Recovery: Samsara Sr. Manager, Agents (8374913, Remote-US, 4.0/5) was incorrectly skipped_title on Nov 27 scan — "Sr. Manager, Agents" lacked exact "Engineering Manager" phrase. Manual review confirms EM archetype fit. See reports/scout-2026-11-30.md. Backlog: Databricks FDE CO (4.5/5) + 3x Temporal Staff SWE (4.0-4.3/5) + Fivetran EM Denver (4.1/5) + 2x Samsara EM (4.0/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-29 full scan — 0 new matches (40+ companies: Greenhouse API + Ashby API + WebSearch). Market quiet 12th consecutive day. M&A discoveries: Confluent→IBM ($11B, March 2026), Replicate→Cloudflare (Nov 2025) — both portals disabled. Shield AI: 0 open positions. Dagster: empty board ongoing. All candidate matches confirmed previously discovered. See reports/scout-2026-11-29.md. Backlog: Databricks FDE CO (4.5/5) + 2x Temporal Staff SWE (4.1-4.3/5) + Fivetran EM Denver (4.1/5) + Samsara Mgr Infra (4.0/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-28 quickcheck — 0 new matches (36 companies: Greenhouse API only). 8229 total jobs fetched. Dead boards: none. Market quiet. -->
@@ -41,6 +42,20 @@
 <!-- Scout: 2026-12-01 full scan — 1 new match (40+ companies: Greenhouse API + WebSearch). Anthropic EM Engineering Trust (5492812008, SF/NYC 3.7/5) — genuinely new, not in prior history. Market quiet. All major pipeline items confirmed still open. See reports/scout-2026-12-01.md. Backlog: Samsara Sr Mgr Agents (4.0/5) + Chainguard EM AI CICD (4.3/5) + 5x Temporal Staff SWE (4.0-4.5/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-30 quickcheck #2 — 3 new matches (36 companies: Greenhouse API only). Vercel: Security SWE Detection & Response (Remote-US, 3.0/5). Fivetran: Staff SWE Backend (Oakland CA not remote, 3.5/5). Nuro: MLE Sensor Simulation (Mountain View, 3.5/5). Anduril timed out. GetYourGuide + Dagster: 0 jobs (empty boards). Total: 5,616 jobs fetched across 35 companies. -->
 
+## 2026-12-02 — Scout Scan (5 new matches)
+
+### Borderline Top Pick (3.9)
+
+- [ ] 2026-12-02 | **Netflix** | Engineering Manager, Content Data Foundations | Los Gatos, CA | Score: 3.9 | https://jobs.netflix.com (verify: content-data-foundations) <!-- EM archetype fit. Same CIS org as Patrick's existing Content Data Products application (applied 2026-04-08). $436K-710K. Los Gatos relocation acceptable. EM gap: ~3yr informal vs. likely 5yr formal req. Posting may be from Jun 2026 — verify status before applying. High-value warm path: leverage existing Netflix Content application trail. -->
+
+### Other Matches (3.5–3.9)
+
+- [ ] 2026-12-02 | **Netflix** | Staff Data Engineer (L6) - Ads | Remote (US) | Score: 3.7 | https://jobs.netflix.com (verify: staff-data-engineer-l6-ads) <!-- US remote. $510K-820K. 15+ yr requirement (Patrick ~10yr). Ad-tech gap. Strong DE/distributed systems match. Discovery: workingnomads "3 weeks ago" — fresh posting. Verify on jobs.netflix.com. High comp warrants evaluation despite gaps. -->
+- [ ] 2026-12-02 | **OpenAI** | Data Engineering Manager, Devices | San Francisco, CA | Score: 3.5 | https://openai.com/careers/data-engineering-manager-devices-san-francisco/ <!-- DE management for manufacturing/device analytics/trust&safety/logistics. SF required (relocation acceptable). ~$325K-405K est. EM gap same as prior OpenAI EM roles. Apply via Ashby. -->
+- [ ] 2026-12-02 | **OpenAI** | Data Engineering Manager, Growth & Revenue | San Francisco, CA | Score: 3.5 | https://openai.com/careers/data-engineering-manager-growth-and-revenue-san-francisco/ <!-- Revenue/growth analytics DE management. SF required. Same comp/EM gap as Devices role. Apply via Ashby. -->
+- [ ] 2026-12-02 | **OpenAI** | Engineering Manager, ChatGPT Search Infrastructure | San Francisco, CA | Score: 3.4 | https://openai.com/careers/engineering-manager-chatgpt-search-infrastructure-san-francisco/ <!-- Search infra EM. SF required. Specialized domain. Below 3.5 threshold — evaluate only if other OpenAI EM roles don't fit. Apply via Ashby. -->
+
+---
 ## 2026-12-01 — Scout Scan (1 new match)
 
 ### Other Matches (3.5–3.9)
