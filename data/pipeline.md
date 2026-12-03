@@ -9588,3 +9588,271 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002 <!-- Databricks: Staff Software Engineer- Databricks AI | Bengaluru, India | scout:greenhouse-api 2026-12-02 -->
 - https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002 <!-- Databricks: Staff Software Engineer - Storage I/O | Amsterdam, Netherlands | scout:greenhouse-api 2026-12-02 -->
 - https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002 <!-- Databricks: Staff Software Engineer - Threat and Abuse Defense | Mountain View, California | scout:greenhouse-api 2026-12-02 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5445760008 <!-- Anthropic: Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases) | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5440821008 <!-- Anthropic: Applied AI Engineer, Beneficial Deployments (Lab Automation) | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5390795008 <!-- Anthropic: Applied AI Engineer, Enterprise | Munich, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5390754008 <!-- Anthropic: Applied AI Engineer, Enterprise | Paris, France | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5432575008 <!-- Anthropic: Applied AI Engineer, Startups | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5492812008 <!-- Anthropic: Engineering Manager, Engineering Trust | San Francisco, CA | New York City, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5477753008 <!-- Anthropic: Principal Engineer, Privacy | London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5115935008 <!-- Anthropic: Research Engineer, Machine Learning (Reinforcement Learning) | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/4613568008 <!-- Anthropic: Research Engineer, Machine Learning (Reinforcement Learning)  | San Francisco, CA | New York City, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5198108008 <!-- Anthropic: Research Engineer, Machine Learning (RL Velocity) | Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5198074008 <!-- Anthropic: Research Engineer, Machine Learning (RL Velocity) | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5400160008 <!-- Anthropic: Software Engineer, Business Technology | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5412272008 <!-- Anthropic: Software Engineer, Observability & Profiling | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5309917008 <!-- Anthropic: Staff Engineer, Datacenter Server Lifecycle | Sydney, Australia | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5211297008 <!-- Anthropic: Staff Infrastructure Engineer, Cluster Infrastructure | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5499333008 <!-- Anthropic: Staff+ Site Reliability Engineer, Fleet & Capacity | San Francisco, CA | New York City, NY | Seattle, WA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5499346008 <!-- Anthropic: Staff+ Software Engineer, Cloud Billing & Cost Attribution | San Francisco, CA | New York City, NY | Seattle, WA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5073998008 <!-- Anthropic:  Staff Software Engineer, Continuous Integration | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5484144008 <!-- Anthropic: Staff+ Software Engineer, Deployment | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5499340008 <!-- Anthropic: Staff+ Software Engineer, Fleet Observability & Telemetry | San Francisco, CA | New York City, NY | Seattle, WA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5074908008 <!-- Anthropic: Staff+ Software Engineer, Safeguards Infrastructure  | London, UK | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007 <!-- Anduril: 2027 Early Career Software Engineer | Dublin, Dublin, Ireland | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007 <!-- Anduril: Classified Cloud & Platform Engineer | Washington, District of Columbia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5287472007?gh_jid=5287472007 <!-- Anduril: Data Platform Lead, Product Lifecycle Operations | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007 <!-- Anduril: Flight Software Engineer | Atlanta, Georgia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007 <!-- Anduril: Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Anchorage, Alaska, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007 <!-- Anduril: Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Washington, District of Columbia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5271092007?gh_jid=5271092007 <!-- Anduril: Full Stack Software Engineer - Core Infrastructure | Atlanta, Georgia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281208007?gh_jid=5281208007 <!-- Anduril: GNC Software Engineer | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5282384007?gh_jid=5282384007 <!-- Anduril: Hardware Test Engineering Manager | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5282155007?gh_jid=5282155007 <!-- Anduril: Infrastructure Engineer, Space | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5280628007?gh_jid=5280628007 <!-- Anduril: Manufacturing Test Engineering Manager | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5282383007?gh_jid=5282383007 <!-- Anduril: Manufacturing Test Engineering Manager | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5308169007?gh_jid=5308169007 <!-- Anduril: Mechanical Engineering Manager | Atlanta, Georgia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5102993007?gh_jid=5102993007 <!-- Anduril: Mission Software Engineer | Amsterdam, North Holland, Netherlands | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5316220007?gh_jid=5316220007 <!-- Anduril: Mission Software Engineer | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007 <!-- Anduril: Mission Software Engineer, Intelligence Systems | Reston, Virginia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5295391007?gh_jid=5295391007 <!-- Anduril: Mission Software Engineer - Vehicle Software | Melbourne, Victoria, Australia | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007 <!-- Anduril: Mission Systems Software Engineer | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5295246007?gh_jid=5295246007 <!-- Anduril: Platform Engineer | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5295936007?gh_jid=5295936007 <!-- Anduril: Platform Engineer | Washington, District of Columbia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5287275007?gh_jid=5287275007 <!-- Anduril: Principal Engineer, MEP & Building Systems | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5169836007?gh_jid=5169836007 <!-- Anduril: Principal Engineer, Space Special Projects  | Chantilly, Virginia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5273065007?gh_jid=5273065007 <!-- Anduril: Product Data Engineer | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5295058007?gh_jid=5295058007 <!-- Anduril: Product Data Engineer | Ashville, Ohio, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5291892007?gh_jid=5291892007 <!-- Anduril: Production Master Data Engineer | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5282382007?gh_jid=5282382007 <!-- Anduril: Production Test Engineering Manager, EW | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007 <!-- Anduril: Realtime Software Engineer | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5283589007?gh_jid=5283589007 <!-- Anduril: Senior Backend Software Engineer (Arsenal 2) | Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5287921007?gh_jid=5287921007 <!-- Anduril: Senior DevOps Engineer, Space | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5283576007?gh_jid=5283576007 <!-- Anduril: Senior Full-Stack Software Engineer (Arsenal 2) | Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5302016007?gh_jid=5302016007 <!-- Anduril: Senior Full Stack Software Engineer, Intelligence Systems  | Reston, Virginia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281209007?gh_jid=5281209007 <!-- Anduril: Senior GNC Software Engineer | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5291706007?gh_jid=5291706007 <!-- Anduril: Senior Machine Learning Engineer (Applied Intelligence) | Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5312927007?gh_jid=5312927007 <!-- Anduril: Senior Mission Software Engineer | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5313361007?gh_jid=5313361007 <!-- Anduril: Senior Mission Systems Software Engineer | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5176778007?gh_jid=5176778007 <!-- Anduril: Senior Platform Engineer / Senior DevOps Engineer / Senior Infrastructure Engineer / Senior Site Reliability Engineer | Sydney, New South Wales, Australia | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5102918007?gh_jid=5102918007 <!-- Anduril: Senior Robotics Software Engineer, Behaviors,  Maneuver Dominance  | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5172478007?gh_jid=5172478007 <!-- Anduril: Senior Site Reliability Engineer | Sydney, New South Wales, Australia | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281211007?gh_jid=5281211007 <!-- Anduril: Senior Software Engineer, Battlespace Awareness  | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5279976007?gh_jid=5279976007 <!-- Anduril: Senior Software Engineer, EW | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5314636007?gh_jid=5314636007 <!-- Anduril: Senior Software Engineer - Fleet Management | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281223007?gh_jid=5281223007 <!-- Anduril: Senior Software Engineer- Infrastructure  | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5229430007?gh_jid=5229430007 <!-- Anduril: Senior Software Engineer, Manufacturing | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5215086007?gh_jid=5215086007 <!-- Anduril: Senior Software Engineer, Maritime Enabling Technology | Quincy, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281213007?gh_jid=5281213007 <!-- Anduril: Senior Software Engineer, Rust  | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5283150007?gh_jid=5283150007 <!-- Anduril: Senior Software Engineer, TeamCenter PLM | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007 <!-- Anduril: Senior Software Engineer, Video | Seattle, Washington, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007 <!-- Anduril: Senior Software Engineer, Video | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007 <!-- Anduril: Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5280959007?gh_jid=5280959007 <!-- Anduril: Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5272039007?gh_jid=5272039007 <!-- Anduril: Site Reliability Engineer, Strategic Defense | Washington, District of Columbia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5174717007?gh_jid=5174717007 <!-- Anduril: Software Engineer, Agent Platform | Washington, District of Columbia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5293883007?gh_jid=5293883007 <!-- Anduril: Software Engineer, AI | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007 <!-- Anduril: Software Engineer, Battlespace Awareness  | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007 <!-- Anduril: Software Engineer - Command and Control A600 | Atlanta, Georgia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/4596297007?gh_jid=4596297007 <!-- Anduril: Software Engineer, Connected Warfare | Washington, District of Columbia, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5279793007?gh_jid=5279793007 <!-- Anduril: Software Engineer, ERP Applications & Development | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5274647007?gh_jid=5274647007 <!-- Anduril: Software Engineer- Infrastructure  | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5291774007?gh_jid=5291774007 <!-- Anduril:  Software Engineering Manager (ArsenalOS Deployment) | Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5291969007?gh_jid=5291969007 <!-- Anduril: Software Engineering Manager (Factory Data) | Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281217007?gh_jid=5281217007 <!-- Anduril: Software Engineer, Rust  | Waltham, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5290223007?gh_jid=5290223007 <!-- Anduril: Software Engineer, Sentry Software (Allied Customer Deployment) | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5290228007?gh_jid=5290228007 <!-- Anduril: Software Engineer, Sentry Software (Ground Based Air Defense) | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5290232007?gh_jid=5290232007 <!-- Anduril: Software Engineer, Sentry Software (Manufacturing) | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5312971007?gh_jid=5312971007 <!-- Anduril: Staff Engineer, Radar Systems | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5312968007?gh_jid=5312968007 <!-- Anduril: Staff Engineer, Radar Systems | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5294106007?gh_jid=5294106007 <!-- Anduril: Staff Guidance Navigation and Control Software Engineer (GNC) | Costa Mesa, California, United States; Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/4927589007?gh_jid=4927589007 <!-- Anduril: Staff Machine Learning Engineer, Computer Vision | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5119948007?gh_jid=5119948007 <!-- Anduril: Staff Mission Software Engineer, Undersea Reconnaissance & Strike | Quincy, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5313358007?gh_jid=5313358007 <!-- Anduril: Staff Mission Systems Software Engineer | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5281199007?gh_jid=5281199007 <!-- Anduril: Staff Robotics Software Engineer, CUAS, Omen | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007 <!-- Anduril: Staff Software Engineer | Sydney, New South Wales, Australia | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5191941007?gh_jid=5191941007 <!-- Anduril: Staff Software Engineer | Irvine, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5308703007?gh_jid=5308703007 <!-- Anduril: Staff Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5314308007?gh_jid=5314308007 <!-- Anduril: Staff Software Engineer (Arsenal 2) | Santa Ana, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5279977007?gh_jid=5279977007 <!-- Anduril: Staff Software Engineer, EW | Costa Mesa, California, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5294987007?gh_jid=5294987007 <!-- Anduril: Staff Software Engineer, Vehicle Management Systems | Boston, Massachusetts, United States | scout:2026-12-03 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5272037007?gh_jid=5272037007 <!-- Anduril: Systems Engineer - Machine Learning | Colorado Springs, Colorado, United States; Huntsville, Alabama, United States | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/polyai/jobs/5036991101 <!-- PolyAI: Senior Software Engineer - Runtime Team  | London, United Kingdom | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/7541123 <!-- Intercom: Engineering Manager, AI Group | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/7372003 <!-- Intercom: Principal Engineer  | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/6386426 <!-- Intercom: Principal Engineer  | Dublin, Ireland | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/6386427 <!-- Intercom: Principal Engineer  | London, England | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/7372016 <!-- Intercom: Senior Machine Learning Scientist | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/7271603 <!-- Intercom: Senior Machine Learning Scientist  | London, England | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/6531495 <!-- Intercom: Senior Machine Learning Scientist  | Dublin, Ireland | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/7271914 <!-- Intercom: Staff Machine Learning Scientist | London, England | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/intercom/jobs/6654793 <!-- Intercom: Staff Machine Learning Scientist  | Dublin, Ireland | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/vercel/jobs/6273062004 <!-- Vercel: Security Software Engineer, Detection & Response | Remote - United States | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/gleanwork/jobs/4757997005 <!-- Glean: Technical Program Manager, LLM Infrastructure | Mountain View, CA | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/speechmatics/jobs/4996448101 <!-- Speechmatics: Senior Machine Learning Engineer | London, England, United Kingdom | scout:2026-12-03 -->
+- https://helsing.ai/jobs/5044261101?gh_jid=5044261101 <!-- Helsing: Controller/in - Öffentliches Preisrecht & Kalkulation (m/w/d) | Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4516967101?gh_jid=4516967101 <!-- Helsing: Deployed AI Engineer | Berlin; London; Munich; Paris | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4871604101?gh_jid=4871604101 <!-- Helsing: Finance Data Engineer | Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4347030101?gh_jid=4347030101 <!-- Helsing: Site Reliability Engineer | Berlin; London; Munich; Paris | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4737931101?gh_jid=4737931101 <!-- Helsing: Software Engineer | Berlin; Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4741565101?gh_jid=4741565101 <!-- Helsing: Software Engineer - Airborne Mission Systems | Berlin; Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4741571101?gh_jid=4741571101 <!-- Helsing: Software Engineer - Autonomous Air Systems | Berlin; Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4741219101?gh_jid=4741219101 <!-- Helsing: Software Engineer - Autonomous Air System V&V | Berlin; Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4125061101?gh_jid=4125061101 <!-- Helsing: Software Engineer - Backend | Berlin; London; Munich; Paris | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4741242101?gh_jid=4741242101 <!-- Helsing: Software Engineer - Ground to Air HMI | Berlin; Munich | scout:2026-12-03 -->
+- https://helsing.ai/jobs/4778869101?gh_jid=4778869101 <!-- Helsing: Staff AI Research Engineer - ML Engineering | Berlin; London; Munich | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003 <!-- Celonis: Full stack AI Engineer | Bangalore, India | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003 <!-- Celonis: Senior Software Engineer | Bangalore, India | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/7978346003?gh_jid=7978346003 <!-- Celonis: Senior Software Engineer - AI Agent Platform | Munich, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/8000343003?gh_jid=8000343003 <!-- Celonis: Senior Software Engineer - Engine Orchestration | Munich, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/7980155003?gh_jid=7980155003 <!-- Celonis: Senior Software Engineer - Query Engine & Database Systems | Munich, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/7886054003?gh_jid=7886054003 <!-- Celonis: Staff Data Engineer  | Bangalore, India | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/celonis/jobs/7791343003?gh_jid=7791343003 <!-- Celonis: Staff Software Engineer | Bangalore, India | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/contentful/jobs/8356206 <!-- Contentful: Demo Software Engineer (f/m/d) | London, England, United Kingdom | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/contentful/jobs/8356240 <!-- Contentful: Demo Software Engineer (f/m/d) | Dublin, Ireland | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/contentful/jobs/8221365 <!-- Contentful: Senior Software Engineer - Personalization (f/m/d) | Berlin, Germany | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8274048?gh_jid=8274048 <!-- HelloFresh: Data Engineer | Auckland, Auckland Region, New Zealand | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8300674?gh_jid=8300674 <!-- HelloFresh: Engineering Manager, Operations Technology (All Genders) | Berlin, Berlin, Germany | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8329400?gh_jid=8329400 <!-- HelloFresh: Fulfillment Technology Analyst | Sydney, New South Wales, Australia | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8173405?gh_jid=8173405 <!-- HelloFresh: Principal Engineer, Growth Mega Alliance (all genders) | Berlin, Berlin, Germany | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8366501?gh_jid=8366501 <!-- HelloFresh: Senior Data Platform Engineer, Intelligent Platforms | Warszawa, Masovian Voivodeship, Poland | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590 <!-- HelloFresh: Senior Machine Learning Engineer, Growth Alliance (all genders) | Warszawa, Masovian Voivodeship, Poland | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8395235?gh_jid=8395235 <!-- HelloFresh: Senior Software Engineer [OPERATIONS TECHNOLOGY] | Boulder, Colorado, United States; Chicago, Illinois, United States | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8395233?gh_jid=8395233 <!-- HelloFresh: Senior Software Engineer [OPERATIONS TECHNOLOGY] | Toronto, Ontario, Canada | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8265299?gh_jid=8265299 <!-- HelloFresh: Staff Machine Learning Product Engineer, AdTech | Toronto, Ontario, Canada | scout:2026-12-03 -->
+- https://careers.hellofresh.com/global/en/job/8411635?gh_jid=8411635 <!-- HelloFresh: Staff Product Backend Engineer, Behavioral Data & Experimentation Platform (all genders) | Berlin, Berlin, Germany | scout:2026-12-03 -->
+- https://n26.com/en-eu/careers/positions/8219953?gh_jid=8219953 <!-- N26: Senior Site Reliability Engineer - Connectivity | Berlin | scout:2026-12-03 -->
+- https://n26.com/en-eu/careers/positions/8378357?gh_jid=8378357 <!-- N26: Site Reliability Engineer - Data Platform | Berlin | scout:2026-12-03 -->
+- https://traderepublic.com/en-de/about?jobId=6539149003&gh_jid=6539149003 <!-- Trade Republic: Backend Engineer (Berlin) | Berlin | scout:2026-12-03 -->
+- https://traderepublic.com/en-de/about?jobId=7718242003&gh_jid=7718242003 <!-- Trade Republic: Backend Engineer (Haskell) | Berlin | scout:2026-12-03 -->
+- https://traderepublic.com/en-de/about?jobId=6327292003&gh_jid=6327292003 <!-- Trade Republic: Backend Engineer (London) | London | scout:2026-12-03 -->
+- https://traderepublic.com/en-de/about?jobId=6539038003&gh_jid=6539038003 <!-- Trade Republic: Backend Engineer (Paris) | Paris | scout:2026-12-03 -->
+- https://traderepublic.com/en-de/about?jobId=6318622003&gh_jid=6318622003 <!-- Trade Republic: Data Platform Engineer  | Berlin | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8583444002?gh_jid=8583444002 <!-- SumUp: Backend Engineer - Cards | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8364212002?gh_jid=8364212002 <!-- SumUp: Data Platform Engineer (Mid-Level) | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8966820002?gh_jid=8966820002 <!-- SumUp: Senior Backend Engineer (Golang) - Business Account | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8951363002?gh_jid=8951363002 <!-- SumUp: Senior Backend Engineer - Identity | Cologne, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8821323002?gh_jid=8821323002 <!-- SumUp: Senior Backend Engineer - Identity | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8842256002?gh_jid=8842256002 <!-- SumUp: Senior Backend Engineer - Run & Grow | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8726158002?gh_jid=8726158002 <!-- SumUp:  Senior DevOps Engineer | Barcelona, Barcelona, Spain; Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8959714002?gh_jid=8959714002 <!-- SumUp: Senior DevOps Engineer | Barcelona, Barcelona, Spain | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8712443002?gh_jid=8712443002 <!-- SumUp: Senior Machine Learning Engineer - Platform Team | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8842348002?gh_jid=8842348002 <!-- SumUp: Senior Software Engineer – Observability | Berlin, Germany | scout:2026-12-03 -->
+- https://sumup.com/careers/positions/8940482002?gh_jid=8940482002 <!-- SumUp: Software Engineer II - LatAm | Santiago, Chile | scout:2026-12-03 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437325 <!-- Scandit:  Senior Backend Engineer (Python) - Computer Vision Platform | Germany | scout:2026-12-03 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437374 <!-- Scandit: Senior Backend Engineer (Python) - Computer Vision Platform | Zurich | scout:2026-12-03 -->
+- https://www.scandit.com/careers/job-description/?gh_jid=8437328 <!-- Scandit: Senior Backend Engineer (Python) - Computer Vision Platform | UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/5818858004 <!-- Isomorphic Labs: Principal Software Engineer (ML Infrastructure), London | London | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/6184829004 <!-- Isomorphic Labs: Research Engineer (LLM Performance), London | London | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/5704870004 <!-- Isomorphic Labs: Research Scientist (Applied LLMs), London | London | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/5539669004 <!-- Isomorphic Labs: Senior Software Engineer (Platform & Infrastructure), London | London | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/6107782004 <!-- Isomorphic Labs: Software Engineer (Scheduler), London | London | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/6217963004 <!-- Isomorphic Labs: Staff Software Engineer (Compute Efficiency), London | London | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/isomorphiclabs/jobs/5837899004 <!-- Isomorphic Labs: Staff Software Engineer (Inference Platform), London | London | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/physicsx/jobs/5035958101 <!-- PhysicsX: AI Engineer: Evals | London | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/physicsx/jobs/5029174101 <!-- PhysicsX: AI Engineer: Post-Training  | London | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/physicsx/jobs/5025659101 <!-- PhysicsX: Platform Engineer - Self Hosting LLMs | London | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/physicsx/jobs/4648881101 <!-- PhysicsX: Senior Machine Learning Engineer | London, United Kingdom | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/physicsx/jobs/4789202101 <!-- PhysicsX: Senior Research Machine Learning Engineer  | New York, United States | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/physicsx/jobs/4981153101 <!-- PhysicsX: Staff Software Engineer, Infrastructure - Python & Kubernetes  | London | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/stabilityai/jobs/5057663101 <!-- Stability AI: Senior Backend Engineer, Platform & API | United States  | scout:2026-12-03 -->
+- https://job-boards.eu.greenhouse.io/stabilityai/jobs/5054495101 <!-- Stability AI: Senior Software Engineer, Audio  | United States | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=8203072003 <!-- Fivetran: Engineering Manager | Bengaluru, Karnataka, India, APAC | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=8075800003 <!-- Fivetran: GRC Staff Engineer | Oakland, California, United States | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=8221931003 <!-- Fivetran: Principal Software Engineer | Remote, Arizona, United States, AMER | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=7780075003 <!-- Fivetran: Senior Software Engineer | Bengaluru, Karnataka, India, APAC | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=8215115003 <!-- Fivetran: Senior Software Engineer | Bengaluru, Karnataka, India, APAC | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=8046052003 <!-- Fivetran: Senior Software Engineer - Fusion Adapters | Bengaluru, Karnataka, India, APAC | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=7818394003 <!-- Fivetran: Software Engineer | Toronto, Ontario, Canada | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=8208924003 <!-- Fivetran: Staff Software Engineer, Backend | Oakland, California, United States, AMER | scout:2026-12-03 -->
+- https://www.fivetran.com/careers/job?gh_jid=7864668003 <!-- Fivetran: Staff Software Engineer, Metadata | Toronto, Ontario, Canada | scout:2026-12-03 -->
+- https://www.samsara.com/company/careers/roles/8336436?gh_jid=8336436 <!-- Samsara: Sales Engineering Manager Select - UK&I | London, England, United Kingdom | scout:2026-12-03 -->
+- https://www.samsara.com/company/careers/roles/7266569?gh_jid=7266569 <!-- Samsara: Senior Software Engineer II  | Bengaluru - BLR1 | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/chainguard/jobs/4733549006 <!-- Chainguard: Senior Software Engineer, Developer Platform | United States - Remote | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/chainguard/jobs/4733191006 <!-- Chainguard: Staff Software Engineer, Developer Platform | United States - Remote | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8203914003 <!-- Rocket Lab: Flight Software Engineer II | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/7984938003 <!-- Rocket Lab: Ground Software Engineer II | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/7992127003 <!-- Rocket Lab: Ground Software Engineer II  | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8015203003 <!-- Rocket Lab: Principal Engineer, Space Payloads | Tucson, AZ | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8055047003 <!-- Rocket Lab: Principal Engineer - TS/SCI Clearance | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8204047003 <!-- Rocket Lab: Principal Flight Software Engineer   | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8203994003 <!-- Rocket Lab: Principal Network Software Engineer - TS/SCI | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8205573003 <!-- Rocket Lab: Senior DevOps Engineer I | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/7657119003 <!-- Rocket Lab: Senior Flight Software Engineer | Auckland, NZ | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8204049003 <!-- Rocket Lab: Senior Flight Software Engineer II | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8200972003 <!-- Rocket Lab: Senior Ground Software Engineer I | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8200818003 <!-- Rocket Lab: Senior Ground Software Engineer I  | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/7985574003 <!-- Rocket Lab: Senior Ground Software Engineer II | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/7684109003 <!-- Rocket Lab: Senior Manager, DevOps Engineering | Chantilly, VA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/7793191003 <!-- Rocket Lab: Senior Manager, DevOps Engineering | Chantilly, VA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8203995003 <!-- Rocket Lab: Senior Network Software Engineer II - Secret Clearance | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8204000003 <!-- Rocket Lab: Senior Network Software Engineer I - Secret Clearance | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8201104003 <!-- Rocket Lab: Senior Software Engineer I - Data Engineering | Long Beach, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8202563003 <!-- Rocket Lab: Senior Software Engineer I - Digital Engineering | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8202565003 <!-- Rocket Lab: Senior Software Engineer II - Digital Engineering | Littleton, CO | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8204599003 <!-- Rocket Lab: Software Engineer II | Pasadena, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/rocketlab/jobs/8218206003 <!-- Rocket Lab: Software Engineer II - Data Engineering | Auckland, NZ | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8430558 <!-- Nuro: Machine Learning Engineer, Sensor Simulation | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8341046 <!-- Nuro: Machine Learning Research Scientist, Active Learning | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=5434059 <!-- Nuro: Machine Learning Research Scientist, Behavior Planning and Prediction  | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=5416913 <!-- Nuro: Machine Learning Research Scientist: Generative Modeling for Planning | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=7439020 <!-- Nuro: Machine Learning Research Scientist, Prediction & Smart Agents | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8384407 <!-- Nuro: Principal Software Engineer, Performance | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=7896050 <!-- Nuro: Senior Software Engineer, Distributed Compute System | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8357721 <!-- Nuro: Senior Software Engineer, Nuro Driver Core Software | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8386877 <!-- Nuro: Senior Software Engineer, Performance | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8175271 <!-- Nuro: Senior/Staff Engineer, Machine Learning - Online Mapping | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=6121565 <!-- Nuro: Senior/Staff Machine Learning Research Scientist: Generative Modeling for Planning | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=6810051 <!-- Nuro: Software Engineer, Performance | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=6523341 <!-- Nuro: Staff Software Engineer, Performance | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://nuro.ai/careersitem?gh_jid=8376286 <!-- Nuro: Technical Lead Software Engineer, Routing | Mountain View, California (HQ) | scout:2026-12-03 -->
+- https://www.zipline.com/open-roles/8200243003?gh_jid=8200243003 <!-- Zipline: Fulfillment Operations Specialist, North Central Region, Nigeria | North Central, Nigeria | scout:2026-12-03 -->
+- https://www.zipline.com/open-roles/8201817003?gh_jid=8201817003 <!-- Zipline: Fulfillment Operations - Warehouse Operator - North Central Region, Nigeria | North Central, Nigeria | scout:2026-12-03 -->
+- https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003 <!-- Zipline: Sr. Client Platform Engineer | South San Francisco, California, USA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/planetlabs/jobs/8276009 <!-- Planet Labs: Senior Identity Platform Engineer | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/planetlabs/jobs/8337813 <!-- Planet Labs: Software Engineer | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/planetlabs/jobs/8190766 <!-- Planet Labs: Software Engineer | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/planetlabs/jobs/8435794 <!-- Planet Labs: Software Engineer, Tasking | Berlin, Germany | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems | United States, Remote | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4745021005 <!-- Scale AI: Infrastructure Software Engineer, Apps Platform | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4660340005 <!-- Scale AI: Machine Learning Fellow - Human Frontier Collective | Canada; United Kingdom; United States | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4728014005 <!-- Scale AI: Machine Learning Research Scientist, Evaluations | San Francisco, CA; Seattle, WA; New York, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4528009005 <!-- Scale AI: Machine Learning Research Scientist, Post-Training | San Francisco, CA; Seattle, WA; New York, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4751081005 <!-- Scale AI: Senior Applied AI Engineer | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4751149005 <!-- Scale AI: Senior Applied AI Engineer | Kuwait City, Kuwait | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4753437005 <!-- Scale AI: Senior Engineering Manager, Kuwait | Kuwait City, Kuwait | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4673310005 <!-- Scale AI: Senior Full-Stack Software Engineer, (Forward Deployed), GPS | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4729979005 <!-- Scale AI: Senior Infrastructure Software Engineer, Apps Platform | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4758377005 <!-- Scale AI: Senior Quality Software Engineer, Agentic Applications  | San Francisco, CA | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4488520005 <!-- Scale AI: Senior / Staff Machine Learning Research Scientist, Agents | San Francisco, CA; Seattle, WA; New York, NY | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4730862005 <!-- Scale AI: Software Engineer - New Grad | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4720050005 <!-- Scale AI: Staff Applied AI Engineer | London, UK | scout:2026-12-03 -->
+- https://job-boards.greenhouse.io/scaleai/jobs/4714527005 <!-- Scale AI: Staff/Senior Machine Learning Research Engineer, Intelligent Systems | San Francisco, CA; New York, NY | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002 <!-- Databricks: Engineering Manager - Notebook Dataplane | Mountain View, California | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8936411002 <!-- Databricks: Pre-sales Field Engineering Manager (Retail & CPG) | London, United Kingdom | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8334738002 <!-- Databricks: Principal Engineer, Compute Fleet Management | Bellevue, Washington | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002 <!-- Databricks: Senior Software Engineer - Backend | Berlin, Germany | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002 <!-- Databricks: Senior Software Engineer - Backend | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8029679002 <!-- Databricks: Senior Software Engineer - Fullstack | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002 <!-- Databricks: Senior Staff Software Engineer - Delta | London, United Kingdom | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002 <!-- Databricks: Senior Staff Software Engineer - Delta | Berlin, Germany | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002 <!-- Databricks: Senior Staff Software Engineer - Delta | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002 <!-- Databricks: Software Engineer - New Grad (2027 Start) - London | London, United Kingdom | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8870159002 <!-- Databricks: Specialist Solutions Architect - Data Engineering | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8961261002 <!-- Databricks: Sr. Engineering Manager - Notebook Foundations | San Francisco, California | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7477627002 <!-- Databricks: Sr. Software Engineer - Storage I/O | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002 <!-- Databricks: Staff Developer Advocate, AI and Machine Learning | San Francisco, California | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002 <!-- Databricks: Staff Software Engineer - Backend | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002 <!-- Databricks: Staff Software Engineer - Backend | Berlin, Germany | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002 <!-- Databricks: Staff Software Engineer - Storage I/O | Amsterdam, Netherlands | scout:2026-12-03 -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002 <!-- Databricks: Staff Software Engineer - Threat and Abuse Defense | Mountain View, California | scout:2026-12-03 -->
