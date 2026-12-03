@@ -60969,4 +60969,20 @@ https://job-boards.greenhouse.io/scaleai/jobs/4758377005	2026-12-02
 2026-12-02	greenhouse-api	Databricks	Sr. Staff Software Engineer, Agentic Applications	Mountain View, California	https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002
 2026-12-02	greenhouse-api	Databricks	Staff Software Engineer- Databricks AI	Bengaluru, India	https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002
 2026-12-02	greenhouse-api	Databricks	Staff Software Engineer - Storage I/O	Amsterdam, Netherlands	https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002
-2026-12-02	greenhouse-api	Databricks	Staff Software Engineer - Threat and Abuse Defense	Mountain View, California	https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002
+2026-12-02	greenhouse-api	Databricks	Staff Software Engineer - Threat and Abuse Defense	Mountain View, California	https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002https://boards-api.greenhouse.io/v1/boards/anthropic/jobs	2026-12-03	scout-2026-12-03	Anthropic API scan	Anthropic	scanned
+https://job-boards.greenhouse.io/anthropic/jobs/5492812008	2026-12-03	scout-2026-12-03	Engineering Manager, Engineering Trust	Anthropic	new-match-4.0
+https://job-boards.greenhouse.io/anthropic/jobs/5490122008	2026-12-03	scout-2026-12-03	Engineering Manager, Privacy Infrastructure	Anthropic	dup-in-pipeline
+https://job-boards.greenhouse.io/anthropic/jobs/5494120008	2026-12-03	scout-2026-12-03	Engineering Manager, Cybersecurity Products	Anthropic	dup-in-pipeline
+https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs	2026-12-03	scout-2026-12-03	Anduril API scan	Anduril	scanned
+https://boards.greenhouse.io/andurilindustries/jobs/5308703007	2026-12-03	scout-2026-12-03	Staff Software Engineer, BA Radar (Broomfield CO)	Anduril	skipped-domain-mismatch
+https://boards-api.greenhouse.io/v1/boards/databricks/jobs	2026-12-03	scout-2026-12-03	Databricks API scan	Databricks	scanned
+https://boards-api.greenhouse.io/v1/boards/fivetran/jobs	2026-12-03	scout-2026-12-03	Fivetran API scan	Fivetran	scanned
+https://boards-api.greenhouse.io/v1/boards/samsara/jobs	2026-12-03	scout-2026-12-03	Samsara API scan	Samsara	scanned
+https://boards-api.greenhouse.io/v1/boards/chainguard/jobs	2026-12-03	scout-2026-12-03	Chainguard API scan	Chainguard	scanned
+https://job-boards.greenhouse.io/chainguard/jobs/4733549006	2026-12-03	scout-2026-12-03	Senior Software Engineer, Developer Platform	Chainguard	new-match-3.5
+https://boards-api.greenhouse.io/v1/boards/scaleai/jobs	2026-12-03	scout-2026-12-03	Scale AI API scan	Scale AI	scanned
+https://boards-api.greenhouse.io/v1/boards/rocketlab/jobs	2026-12-03	scout-2026-12-03	Rocket Lab API scan	Rocket Lab	scanned
+https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs	2026-12-03	scout-2026-12-03	Glean API scan	Glean	scanned
+https://boards-api.greenhouse.io/v1/boards/trueanomalyinc/jobs	2026-12-03	scout-2026-12-03	True Anomaly API scan	True Anomaly	scanned
+https://job-boards.greenhouse.io/trueanomalyinc/jobs/5309645007	2026-12-03	scout-2026-12-03	Engineering Manager, Application Security (Denver)	True Anomaly	skipped-clearance-appsec-mismatch
+https://boards-api.greenhouse.io/v1/boards/dagsterlabs/jobs	2026-12-03	scout-2026-12-03	Dagster API scan	Dagster	empty-board-confirmed

@@ -9529,6 +9529,10 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems | United States, Remote | scout 2026-12-01 -->
 - https://job-boards.greenhouse.io/scaleai/jobs/4758377005 <!-- company: Scale AI | title: Senior Quality Software Engineer, Agentic Applications | loc: San Francisco, CA -->
 
+<!-- scout-scan 2026-12-03 — 2 new matches -->
+- https://job-boards.greenhouse.io/anthropic/jobs/5492812008 <!-- Anthropic: Engineering Manager, Engineering Trust | San Francisco, CA | New York City, NY | $405K-$485K | scout:greenhouse-api 2026-12-03 | score:4.0 | 10+ yrs systems, 3+ yrs EM infra/platform/DevEx, AI agents experience required; team verifies agent-written code -->
+- https://job-boards.greenhouse.io/chainguard/jobs/4733549006 <!-- Chainguard: Senior Software Engineer, Developer Platform | United States - Remote | scout:greenhouse-api 2026-12-03 | score:3.5 | below Staff level target but remote US -->
+
 <!-- scout-quickcheck 2026-12-02 -->
 - https://job-boards.greenhouse.io/anthropic/jobs/5499333008 <!-- Anthropic: Staff+ Site Reliability Engineer, Fleet & Capacity | San Francisco, CA | New York City, NY | Seattle, WA | scout:greenhouse-api 2026-12-02 -->
 - https://job-boards.greenhouse.io/anthropic/jobs/5499346008 <!-- Anthropic: Staff+ Software Engineer, Cloud Billing & Cost Attribution | San Francisco, CA | New York City, NY | Seattle, WA | scout:greenhouse-api 2026-12-02 -->
