@@ -9856,3 +9856,9 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002 <!-- Databricks: Staff Software Engineer - Backend | Berlin, Germany | scout:2026-12-03 -->
 - https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002 <!-- Databricks: Staff Software Engineer - Storage I/O | Amsterdam, Netherlands | scout:2026-12-03 -->
 - https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002 <!-- Databricks: Staff Software Engineer - Threat and Abuse Defense | Mountain View, California | scout:2026-12-03 -->
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5499346008 <!-- Anthropic: Staff+ Software Engineer, Cloud Billing & Cost Attribution | San Francisco, CA | New York City, NY | Seattle, WA | scout:2026-12-03 -->
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5499340008 <!-- Anthropic: Staff+ Software Engineer, Fleet Observability & Telemetry | San Francisco, CA | New York City, NY | Seattle, WA | scout:2026-12-03 -->
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5314601007 <!-- True Anomaly: Engineering Manager, FPGA | Denver, CO; Long Beach, CA | scout:2026-12-03 -->
+- [ ] https://www.fivetran.com/careers/job?gh_jid=8221931003 <!-- Fivetran: Principal Software Engineer | Remote, Arizona, United States, AMER | scout:2026-12-03 -->
+- [ ] https://job-boards.greenhouse.io/chainguard/jobs/4733191006 <!-- Chainguard: Staff Software Engineer, Developer Platform | United States - Remote | scout:2026-12-03 -->
