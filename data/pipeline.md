@@ -1,4 +1,5 @@
 # Pipeline — Pending Offers
+<!-- Scout: 2026-12-04 quickcheck — 2 new matches (36 companies: Greenhouse API only). 8149 total jobs, 429 new URLs logged. Anthropic: Security SWE Claude Code (SF/NYC 5501749008). Planet Labs: SWE Missions Software (US Remote 8414742). Near-misses: Anduril Product Data Engineer (Quincy MA - location rejected), Fivetran Staff SWE Backend (NYC - not remote), Planet Labs SWE Canada Remote (CA - location rejected). Dead boards: Dagster (empty/0 jobs), GetYourGuide (0 jobs). See reports/scout-quickcheck-2026-12-04.md. -->
 <!-- Scout: 2026-12-02 full scan — 5 new matches (36 Greenhouse API + 4 WebSearch: Netflix, OpenAI, Temporal, Aurora). Netflix Staff DE L6 Ads (Remote-US $510K-820K 3.7/5) + Netflix EM Content Data Foundations (Los Gatos $436K-710K 3.9/5) + 3x OpenAI EM roles (SF 3.4-3.5/5). No matches ≥4.0. Market quiet 15th consecutive day but Netflix+OpenAI activity resumed. Temporal Greenhouse board confirmed still 404. See reports/scout-2026-12-02.md. Backlog: Samsara Sr Mgr Agents (4.0/5) + Chainguard EM AI CICD (4.3/5) + 5x Temporal Staff SWE (4.0-4.5/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-30 full scan — 1 new match (50+ companies: Greenhouse API + Ashby API + WebSearch). Quiet streak broken. Recovery: Samsara Sr. Manager, Agents (8374913, Remote-US, 4.0/5) was incorrectly skipped_title on Nov 27 scan — "Sr. Manager, Agents" lacked exact "Engineering Manager" phrase. Manual review confirms EM archetype fit. See reports/scout-2026-11-30.md. Backlog: Databricks FDE CO (4.5/5) + 3x Temporal Staff SWE (4.0-4.3/5) + Fivetran EM Denver (4.1/5) + 2x Samsara EM (4.0/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-29 full scan — 0 new matches (40+ companies: Greenhouse API + Ashby API + WebSearch). Market quiet 12th consecutive day. M&A discoveries: Confluent→IBM ($11B, March 2026), Replicate→Cloudflare (Nov 2025) — both portals disabled. Shield AI: 0 open positions. Dagster: empty board ongoing. All candidate matches confirmed previously discovered. See reports/scout-2026-11-29.md. Backlog: Databricks FDE CO (4.5/5) + 2x Temporal Staff SWE (4.1-4.3/5) + Fivetran EM Denver (4.1/5) + Samsara Mgr Infra (4.0/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
@@ -43,6 +44,14 @@
 <!-- Scout: 2026-12-01 full scan — 1 new match (40+ companies: Greenhouse API + WebSearch). Anthropic EM Engineering Trust (5492812008, SF/NYC 3.7/5) — genuinely new, not in prior history. Market quiet. All major pipeline items confirmed still open. See reports/scout-2026-12-01.md. Backlog: Samsara Sr Mgr Agents (4.0/5) + Chainguard EM AI CICD (4.3/5) + 5x Temporal Staff SWE (4.0-4.5/5) + OpenAI EM Statsig Seattle (4.0/5) all still unactioned. -->
 <!-- Scout: 2026-11-30 quickcheck #2 — 3 new matches (36 companies: Greenhouse API only). Vercel: Security SWE Detection & Response (Remote-US, 3.0/5). Fivetran: Staff SWE Backend (Oakland CA not remote, 3.5/5). Nuro: MLE Sensor Simulation (Mountain View, 3.5/5). Anduril timed out. GetYourGuide + Dagster: 0 jobs (empty boards). Total: 5,616 jobs fetched across 35 companies. -->
 
+## 2026-12-04 — Quickcheck (2 new matches)
+
+### Other Matches (unscored — quickcheck discovery)
+
+- [ ] 2026-12-04 | **Anthropic** | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5501749008 <!-- NEW 2026-12-04 quickcheck. Claude Code team — directly relevant to Patrick's tooling work. SF/NYC only. Security specialty angle. Evaluate: does security focus fit or is it a lateral specialization? -->
+- [ ] 2026-12-04 | **Planet Labs** | Software Engineer, Missions Software | United States, Remote | https://job-boards.greenhouse.io/planetlabs/jobs/8414742 <!-- NEW 2026-12-04 quickcheck. US Remote. Space/satellite data platform. Patrick's aerospace interest + distributed systems fit. Near-miss sibling: Canada Remote variant (8429373) logged to history only. -->
+
+---
 ## 2026-12-02 — Scout Scan (5 new matches)
 
 ### Borderline Top Pick (3.9)
