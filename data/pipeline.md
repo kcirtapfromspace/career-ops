@@ -9902,3 +9902,12 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5314601007 <!-- True Anomaly: Engineering Manager, FPGA | Denver, CO; Long Beach, CA | scout:2026-12-03 -->
 - [ ] https://www.fivetran.com/careers/job?gh_jid=8221931003 <!-- Fivetran: Principal Software Engineer | Remote, Arizona, United States, AMER | scout:2026-12-03 -->
 - [ ] https://job-boards.greenhouse.io/chainguard/jobs/4733191006 <!-- Chainguard: Staff Software Engineer, Developer Platform | United States - Remote | scout:2026-12-03 -->
+
+## 2026-12-08 — Scout Scan (6 new matches)
+
+- [ ] https://explore.jobs.netflix.net/careers/job/790315764775 <!-- Netflix: Senior Engineering Manager, Privacy Infrastructure Engineering | Remote US | $436K-$791K | scout:2026-12-08 -->
+- [ ] https://explore.jobs.netflix.net/careers/job/790319238812 <!-- Netflix: Engineering Manager, Online Data Stores (ODS) | Los Gatos, CA | $436K-$791K | scout:2026-12-08 -->
+- [ ] https://explore.jobs.netflix.net/careers/job/790319260963 <!-- Netflix: Engineering Manager, Capabilities Enablement | Remote US | $436K-$791K | scout:2026-12-08 -->
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504497008 <!-- Anthropic: Engineering Manager, Commerce Platform | NYC, NY; San Francisco, CA; Seattle, WA | scout:2026-12-08 -->
+- [ ] https://explore.jobs.netflix.net/careers/job/790319241995 <!-- Netflix: Engineering Manager, Platform Apps and Innovation | Los Gatos, CA | scout:2026-12-08 -->
+- [ ] https://explore.jobs.netflix.net/careers/job/790315710660 <!-- Netflix: Engineering Manager, Ads Signals & Targeting | NYC, NY; Los Gatos, CA | scout:2026-12-08 -->
