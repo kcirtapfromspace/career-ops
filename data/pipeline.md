@@ -9911,3 +9911,8 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5504497008 <!-- Anthropic: Engineering Manager, Commerce Platform | NYC, NY; San Francisco, CA; Seattle, WA | scout:2026-12-08 -->
 - [ ] https://explore.jobs.netflix.net/careers/job/790319241995 <!-- Netflix: Engineering Manager, Platform Apps and Innovation | Los Gatos, CA | scout:2026-12-08 -->
 - [ ] https://explore.jobs.netflix.net/careers/job/790315710660 <!-- Netflix: Engineering Manager, Ads Signals & Targeting | NYC, NY; Los Gatos, CA | scout:2026-12-08 -->
+
+## Quick-Check 2026-12-08
+
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=4756920002 <!-- Databricks: Senior Software Engineer - Database Engine Internals | San Francisco, CA | scout:2026-12-08 -->
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5505465008 <!-- Anthropic: Staff+ Software Engineer, Multi-Agent Systems | San Francisco, CA | scout:2026-12-08 -->
