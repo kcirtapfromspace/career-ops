@@ -9930,3 +9930,10 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 ## Quick-Check 2026-12-09
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5505956008 <!-- Anthropic: Engineering Manager, Multi-Agent Systems | San Francisco, CA | quickcheck 2026-12-09 — Dream company. EM role for the Multi-Agent Systems team at Anthropic. High-priority — evaluate. -->
+
+<!-- scout-quickcheck-2026-12-10 -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5323472007?gh_jid=5323472007
+- https://boards.greenhouse.io/andurilindustries/jobs/5323480007?gh_jid=5323480007
+- https://boards.greenhouse.io/andurilindustries/jobs/5323447007?gh_jid=5323447007
+- https://boards.greenhouse.io/andurilindustries/jobs/5323475007?gh_jid=5323475007
+- https://boards.greenhouse.io/andurilindustries/jobs/5323481007?gh_jid=5323481007
