@@ -1,7 +1,26 @@
 # Pipeline — Pending Offers
+<!-- Scout: 2026-12-13 full scan — 3 new matches (31 companies: 25 Greenhouse API + WebSearch OpenAI/Fly.io/Stability AI/Netflix/Aurora). Databricks: EM Notebook Dataplane (Mountain View 4.5/5 — new ID 8940488002). OpenAI: Manager DE Trust & Safety (SF 4.0/5). Stability AI: Staff SWE Data (Remote-US 4.0/5). Skipped 2 dupes: OpenAI IO/Devices DEM + Chainguard EM AI CICD already in pipeline. Unverified: Fly.io EM + Platform Proxy (JS-rendered, manual check at fly.io/jobs). Dead boards: Dagster (empty/merged), Trade Republic (empty), Aurora (404 — now aurora.tech/jobs). 14 new URLs logged to history. Market quiet streak day 22. ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) + Temporal Sr Staff SWE Open Source Server (4.5/5) still unactioned. See reports/scout-2026-12-13.md. -->
 <!-- Scout: 2026-12-12 full scan — 2 new matches (50+ companies: 36 Greenhouse API + WebSearch OpenAI/Netflix/Temporal/Aurora/Snowflake). Netflix: Senior DE Manager Member Foundations & Innovation (US Remote 4.0/5 — first appearance). OpenAI: EM Artifacts (SF 3.3/5 — Aug 2026 posting missed by prior scans). Dead boards: GetYourGuide (404), Factorial (404). 59 new URLs logged to history. Market quiet streak day 21. ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) + Temporal Sr Staff SWE Open Source Server (4.5/5) still unactioned. See reports/scout-2026-12-12.md. -->
 <!-- Scout: 2026-12-11 quickcheck — 1 new match (36 companies: Greenhouse API only). Planet Labs: Software Engineer (United States, Remote 8431751). Anduril timed out first pass, retried — 0 new matches (72 new URLs logged to history). Dead boards: GetYourGuide (404). Total jobs scanned: 5558. Market quiet streak day 20. ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) + Temporal Sr Staff SWE Open Source Server (4.5/5) still unactioned. See reports/scout-quickcheck-2026-12-11.md. -->
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8431751 <!-- Planet Labs: Software Engineer (United States, Remote) | found 2026-12-11 -->
+
+---
+## 2026-12-13 — Full Scan (3 new matches)
+
+### Top Picks (4.0–4.5/5)
+
+- [ ] 2026-12-13 | **Databricks** | Engineering Manager, Notebook Dataplane | Mountain View, CA (verify remote option) | Score: 4.5 | https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002 <!-- NEW 2026-12-13. Genuinely new ID (sibling of Sr EM 8190108002 from Oct scan). EM archetype + data infra domain + first-tier data/AI company. Patrick's K8s/orchestration/data platform background fits Notebook Dataplane team. Comp typically $280K–$400K+ TC. Location: Mountain View CA — not in explicit relocate_ok (Los Gatos/SF/Seattle/Bend) but Bay Area adjacent; verify remote option before committing. Verification: unconfirmed (batch mode). -->
+- [ ] 2026-12-13 | **OpenAI** | Manager, Data Engineering, Trust & Safety | San Francisco, CA | Score: 4.0 | https://openai.com/careers/manager-data-engineering-trust-and-safety-san-francisco/ <!-- NEW 2026-12-13. First appearance in scan history. DE management archetype — primary target. First-tier AI company. SF relocation acceptable. Est. comp $325K–$405K. Apply alongside IO/Devices + Devices + Artifacts already in pipeline. EM experience gap same risk as sibling OpenAI EM roles. Verification: unconfirmed (batch mode). -->
+- [ ] 2026-12-13 | **Stability AI** | Staff Software Engineer, Data | Remote (United States) | Score: 4.0 | https://job-boards.eu.greenhouse.io/stabilityai/jobs/5018185101 <!-- NEW 2026-12-13. Staff IC archetype + data focus + US Remote. Stack likely Python/Spark/Kafka — fits Patrick's background. Comp typically $200K–$300K at Staff. Note: verify company financial stability before deep-investing. Verification: unconfirmed (batch mode). -->
+
+### Below Threshold (3.5/5)
+
+- [ ] 2026-12-13 | **Stability AI** | Senior Backend Engineer, Platform & API | United States (Remote) | Score: 3.5 | https://job-boards.eu.greenhouse.io/stabilityai/jobs/5057663101 <!-- Secondary target level. Apply only if comp ≥$185K confirmed and pipeline is otherwise empty. -->
+
+### Unverified (JS-rendered — manual check at fly.io/jobs)
+
+- [ ] 2026-12-13 | **Fly.io** | Platform Engineer: Proxy | Remote, ~$190K–$225K | Score: ~4.5 if active | https://fly.io/jobs/platform-proxy <!-- HIGH PRIORITY IF ACTIVE. Fly.io proxy layer is Rust-based networking — direct hit for Patrick's Rust/Axum/distributed systems background. $190K–$225K remote in range. Page 404 on WebFetch (JS-rendered). Manual check at fly.io/jobs required. -->
+- [ ] 2026-12-13 | **Fly.io** | Engineering Manager | Remote (fully remote company) | Score: ~4.0 if active | https://fly.io/jobs/engineering-manager/ <!-- Fly.io is fully remote, Rust/Go infra platform. EM archetype fit. Page 404 on WebFetch (JS-rendered). Manual check at fly.io/jobs required. -->
 
 ---
 ## 2026-12-12 — Full Scan (2 new matches)
