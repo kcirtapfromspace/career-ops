@@ -10001,3 +10001,13 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8414742 <!-- Planet Labs: Software Engineer, Missions Software (United States, Remote) | found 2026-12-10 -->
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8429373 <!-- Planet Labs: Software Engineer, Missions Software (Canada, Remote) | found 2026-12-10 -->
 - [ ] https://job-boards.greenhouse.io/scaleai/jobs/4758377005 <!-- Scale AI: Senior Quality Software Engineer, Agentic Applications  (San Francisco, CA) | found 2026-12-10 -->
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007 <!-- Anduril: Software Engineer, Rust  (Broomfield, Colorado, United States) | found 2026-12-14 -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007 <!-- Anduril: Software Engineer, Rust  (Waltham, Massachusetts, United States) | found 2026-12-14 -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326317007?gh_jid=5326317007 <!-- Anduril: Staff Software Engineer, World Model  (Seattle, Washington, United States) | found 2026-12-14 -->
+- [ ] https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911 <!-- Samsara: Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI) (Remote - US) | found 2026-12-14 -->
+- [ ] https://nuro.ai/careersitem?gh_jid=8357721 <!-- Nuro: Senior Software Engineer, Nuro Driver Core Software (Mountain View, California (HQ)) | found 2026-12-14 -->
+- [ ] https://nuro.ai/careersitem?gh_jid=6523341 <!-- Nuro: Staff Software Engineer, Performance (Mountain View, California (HQ)) | found 2026-12-14 -->
+- [ ] https://nuro.ai/careersitem?gh_jid=8376286 <!-- Nuro: Technical Lead Software Engineer, Routing (Mountain View, California (HQ)) | found 2026-12-14 -->
+- [ ] https://www.zipline.com/open-roles/8204030003?gh_jid=8204030003 <!-- Zipline: Senior Full Stack Software Engineer, Data (South San Francisco, California, USA) | found 2026-12-14 -->
+- [ ] https://www.zipline.com/open-roles/8213448003?gh_jid=8213448003 <!-- Zipline: Staff Software Engineer - Maps & Routing (South San Francisco, California, USA) | found 2026-12-14 -->
