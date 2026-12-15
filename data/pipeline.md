@@ -1,4 +1,5 @@
 # Pipeline — Pending Offers
+<!-- Scout: 2026-12-15 quickcheck (PM) — 2 new matches (36 companies: Greenhouse API only). Anthropic: Staff+ SWE Developer Experience (SF/NYC/Seattle, 5510980008 — new req, prior 5398218008 is different posting). True Anomaly: Sr TPM Platform Engineering (Denver/Long Beach, 5327597007). 26 raw API matches audited; 24 dupes confirmed in history (dedup regex bug). Dead boards: GetYourGuide (404). ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + True Anomaly Principal Data Engineer (5220130007, Dec 15, 4.5/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) still unactioned. See reports/scout-quickcheck-2026-12-15.md. -->
 <!-- Scout: 2026-12-14 quickcheck (PM) — 2 new matches (36 companies: Greenhouse API only). Databricks: AI Engineer FDE (United States, 8410762002). Scale AI: Senior EM Security Foundations (SF, 4764248005). 90 new URLs logged to history. Dead: GetYourGuide (404). Total scanned: 8146. ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) + Temporal Sr Staff SWE Open Source Server (4.5/5) still unactioned. See reports/scout-quickcheck-2026-12-14.md. -->
 <!-- Scout: 2026-12-14 full scan — 3 new matches (23 companies: 18 Greenhouse API + WebSearch OpenAI/Netflix/Fly.io/Aurora/Snowflake + Temporal UUID check). OpenAI: EM Core Services (SF $293K-$385K 4.3/5) + DE Core Experimentation (Bellevue $347K-$385K 4.0/5) + SWE Data Infrastructure (SF hybrid $266K-$445K 3.7/5). 18 new URLs logged. Market quiet streak day 23. ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) + Temporal Sr Staff SWE Open Source Server (4.5/5) still unactioned. See reports/scout-2026-12-14.md. -->
 <!-- Scout: 2026-12-13 full scan — 3 new matches (31 companies: 25 Greenhouse API + WebSearch OpenAI/Fly.io/Stability AI/Netflix/Aurora). Databricks: EM Notebook Dataplane (Mountain View 4.5/5 — new ID 8940488002). OpenAI: Manager DE Trust & Safety (SF 4.0/5). Stability AI: Staff SWE Data (Remote-US 4.0/5). Skipped 2 dupes: OpenAI IO/Devices DEM + Chainguard EM AI CICD already in pipeline. Unverified: Fly.io EM + Platform Proxy (JS-rendered, manual check at fly.io/jobs). Dead boards: Dagster (empty/merged), Trade Republic (empty), Aurora (404 — now aurora.tech/jobs). 14 new URLs logged to history. Market quiet streak day 22. ⚠️ BACKLOG URGENT: Anthropic EM Multi-Agent Systems (5505956008, Dec 9, 5.0/5) + Chainguard Staff Dev Platform (4.8/5, since Aug!) + Temporal Sr Staff SWE Open Source Server (4.5/5) still unactioned. See reports/scout-2026-12-13.md. -->
@@ -10022,6 +10023,17 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://www.zipline.com/open-roles/8204030003?gh_jid=8204030003 <!-- Zipline: Senior Full Stack Software Engineer, Data (South San Francisco, California, USA) | found 2026-12-14 -->
 - [ ] https://www.zipline.com/open-roles/8213448003?gh_jid=8213448003 <!-- Zipline: Staff Software Engineer - Maps & Routing (South San Francisco, California, USA) | found 2026-12-14 -->
 
+## 2026-12-15 PM — Quickcheck (2 new matches)
+
+### High Priority
+
+- [ ] 2026-12-15 | **Anthropic** | Staff+ Software Engineer, Developer Experience | San Francisco, CA; New York City, NY; Seattle, WA | Score: TBD | https://job-boards.greenhouse.io/anthropic/jobs/5510980008 <!-- NEW 2026-12-15 quickcheck. New requisition distinct from prior posting 5398218008 (same role title, different req). Anthropic = dream company. Staff+ SWE DevEx org — tooling, SDKs, dev experience for Anthropic products. SF/NYC/Seattle all acceptable. Full eval before applying. -->
+
+### Worth Reviewing
+
+- [ ] 2026-12-15 | **True Anomaly** | Senior Technical Product Manager, Platform Engineering | Denver, CO; Long Beach, CA | Score: TBD | https://job-boards.greenhouse.io/trueanomalyinc/jobs/5327597007 <!-- NEW 2026-12-15 quickcheck. TPM archetype — platform engineering PM at space defense co. Denver location is ideal. True Anomaly: prior data $205K–$325K comp. Note: TPM not pure SWE role; matched via "Platform Engineer" substring. Evaluate fit before queueing for full eval. -->
+
+---
 ## 2026-12-15 — Scout Scan (11 new matches)
 
 - [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5220130007 <!-- True Anomaly: Principal Data Engineer | Denver, CO; Long Beach, CA | $200K-$280K | scout:2026-12-15 | PRIORITY: 4.5/5 — Kafka+dbt+Databricks/Snowflake+Lakehouse exact match; perfect Denver hybrid; evaluate first -->
