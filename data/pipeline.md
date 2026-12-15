@@ -10021,3 +10021,15 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://nuro.ai/careersitem?gh_jid=8376286 <!-- Nuro: Technical Lead Software Engineer, Routing (Mountain View, California (HQ)) | found 2026-12-14 -->
 - [ ] https://www.zipline.com/open-roles/8204030003?gh_jid=8204030003 <!-- Zipline: Senior Full Stack Software Engineer, Data (South San Francisco, California, USA) | found 2026-12-14 -->
 - [ ] https://www.zipline.com/open-roles/8213448003?gh_jid=8213448003 <!-- Zipline: Staff Software Engineer - Maps & Routing (South San Francisco, California, USA) | found 2026-12-14 -->
+
+## 2026-12-15 — Scout Scan (11 new matches)
+
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5220130007 <!-- True Anomaly: Principal Data Engineer | Denver, CO; Long Beach, CA | $200K-$280K | scout:2026-12-15 | PRIORITY: 4.5/5 — Kafka+dbt+Databricks/Snowflake+Lakehouse exact match; perfect Denver hybrid; evaluate first -->
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5099702007 <!-- True Anomaly: Senior Manager, Infrastructure Engineering | Denver, CO; Long Beach, CA; Washington, DC | scout:2026-12-15 | PRIORITY: 4.1/5 — VA.gov-scale infra leadership + K8s multi-cluster fits this role -->
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5166543007 <!-- True Anomaly: Senior Platform Engineer, AI | Denver, CO; Long Beach, CA | $190K-$270K | scout:2026-12-15 | PRIORITY: 3.8/5 — LLM/RAG/MCP/agent frameworks; TS clearance preferred; federal background a plus -->
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5224053007 <!-- True Anomaly: Engineering Manager, Autonomy | Denver, CO; Long Beach, CA | scout:2026-12-15 | PRIORITY: 3.7/5 — EM role, autonomy/robotics domain; Denver hybrid -->
+- [ ] https://job-boards.greenhouse.io/fivetran/jobs/8013525003 <!-- dbt Labs (Fivetran): Senior Engineering Manager, dbt Engine | Denver, CO | scout:2026-12-15 | PRIORITY: 3.7/5 — dbt is in Patrick's stack; EM for dbt core engine -->
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5252981007 <!-- True Anomaly: Engineering Manager, Software (Modeling and Simulation) | Denver, CO; Long Beach, CA | scout:2026-12-15 | PRIORITY: 3.6/5 — EM role; aerospace M&S domain -->
+- [ ] https://job-boards.greenhouse.io/fivetran/jobs/8003720003 <!-- dbt Labs (Fivetran): Senior Software Engineer, Orchestration | Denver, CO | scout:2026-12-15 | PRIORITY: 3.6/5 — Argo/workflow orchestration is Patrick's core domain -->
+- [ ] https://job-boards.greenhouse.io/fivetran/jobs/8225825003 <!-- dbt Labs (Fivetran): AI Technical Engineer | Denver, CO | scout:2026-12-15 | PRIORITY: 3.5/5 — AI tooling on dbt stack; Denver -->
+- [ ] https://job-boards.greenhouse.io/scaleai/jobs/4732798005 <!-- Scale AI: Senior Machine Learning Engineer, Public Sector | Denver, CO | $196K-$245K | scout:2026-12-15 | PRIORITY: 3.3/5 — ⚠️ Requires ACTIVE TS clearance; skip unless Patrick holds one -->
