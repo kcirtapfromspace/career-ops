@@ -10075,3 +10075,7 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/fivetran/jobs/8003720003 <!-- dbt Labs (Fivetran): Senior Software Engineer, Orchestration | Denver, CO | scout:2026-12-15 | PRIORITY: 3.6/5 — Argo/workflow orchestration is Patrick's core domain -->
 - [ ] https://job-boards.greenhouse.io/fivetran/jobs/8225825003 <!-- dbt Labs (Fivetran): AI Technical Engineer | Denver, CO | scout:2026-12-15 | PRIORITY: 3.5/5 — AI tooling on dbt stack; Denver -->
 - [ ] https://job-boards.greenhouse.io/scaleai/jobs/4732798005 <!-- Scale AI: Senior Machine Learning Engineer, Public Sector | Denver, CO | $196K-$245K | scout:2026-12-15 | PRIORITY: 3.3/5 — ⚠️ Requires ACTIVE TS clearance; skip unless Patrick holds one -->
+
+## 2026-12-16 — Scout Quickcheck (1 new match)
+
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/6288853004 <!-- Vercel: Software Engineer, Full-Stack | Hybrid - San Francisco, New York City | scout:2026-12-16 | PRIORITY: 3.0/5 — Vercel SE Full-Stack role, hybrid SF/NYC; frontend-adjacent but Vercel builds AI infra (AI SDK, v0.dev); in-office hybrid required -->
