@@ -10084,3 +10084,22 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 ## 2026-12-16 — Scout Quickcheck (1 new match)
 
 - [ ] https://job-boards.greenhouse.io/vercel/jobs/6288853004 <!-- Vercel: Software Engineer, Full-Stack | Hybrid - San Francisco, New York City | scout:2026-12-16 | PRIORITY: 3.0/5 — Vercel SE Full-Stack role, hybrid SF/NYC; frontend-adjacent but Vercel builds AI infra (AI SDK, v0.dev); in-office hybrid required -->
+
+
+## 2026-12-17 (Scout Scan — 12 new matches)
+
+### Top Pick (4.0+)
+
+- [ ] 2026-12-17 | **Twilio** | Sr Architect, Machine Learning – Identity, Fraud & Risk | Remote - US | Score: 4.0 | https://job-boards.greenhouse.io/twilio/jobs/8396149 <!-- NEW 2026-12-17 scout. Architect-level ML role, remote US. Identity/fraud/risk domain. Distributed systems + data at scale. Twilio = major voice/data infra. First time Twilio scanned via API. Full eval recommended. -->
+
+### Good Matches (3.5–3.9)
+
+- [ ] 2026-12-17 | **Twilio** | Senior/Staff Engineer - Agent Shield | Remote - US | Score: 3.8 | https://job-boards.greenhouse.io/twilio/jobs/8458308 <!-- NEW 2026-12-17 scout. AI/agent security engineering. Staff-level. Remote US. -->
+- [ ] 2026-12-17 | **Life360** | Principal Agentic Engineer, AI Ecosystem | Remote, USA | Score: 3.8 | https://job-boards.greenhouse.io/life360/jobs/8936745002 <!-- NEW 2026-12-17 scout. Principal level. Agentic AI platform. Life360 = consumer app (~80M users), AI-native rebuild. Remote US. Life360 NOT previously in portals.yml — found via API scan today. -->
+- [ ] 2026-12-17 | **Twilio** | Staff Software Engineer, Backend | Remote - US | Score: 3.5 | https://job-boards.greenhouse.io/twilio/jobs/8447760 <!-- NEW 2026-12-17 scout. Staff backend SWE. Remote US. -->
+- [ ] 2026-12-17 | **Twilio** | Manager, Software Engineering | Remote - US | Score: 3.5 | https://job-boards.greenhouse.io/twilio/jobs/8417806 <!-- NEW 2026-12-17 scout. EM role. Remote US. Needs detail check. -->
+- [ ] 2026-12-17 | **Twilio** | Staff, Fullstack Software Engineer (P4) | Remote - US | Score: 3.5 | https://job-boards.greenhouse.io/twilio/jobs/8393931 <!-- NEW 2026-12-17 scout. Staff fullstack (P4). Remote US. -->
+- [ ] 2026-12-17 | **Twilio** | Machine Learning Engineer 4 | Remote - US | Score: 3.5 | https://job-boards.greenhouse.io/twilio/jobs/8405831 <!-- NEW 2026-12-17 scout. ML Engineer L4. Remote US. -->
+- [ ] 2026-12-17 | **Life360** | Staff Software Engineer, Cloud, Direct Revenue | Remote, USA | Score: 3.5 | https://job-boards.greenhouse.io/life360/jobs/8986971002 <!-- NEW 2026-12-17 scout. Staff SWE Cloud. Remote US. AI Native team. -->
+- [ ] 2026-12-17 | **Life360** | Senior Staff AI Security Engineer, AI Platform | Remote, USA | Score: 3.5 | https://job-boards.greenhouse.io/life360/jobs/8950301002 <!-- NEW 2026-12-17 scout. Senior Staff AI Security. Remote US. AI Platform team. -->
+- [ ] 2026-12-17 | **Life360** | Senior Site Reliability Engineer II, Infrastructure | Remote, USA | Score: 3.5 | https://job-boards.greenhouse.io/life360/jobs/8976756002 <!-- NEW 2026-12-17 scout. Senior SRE Infrastructure. Remote US. -->
