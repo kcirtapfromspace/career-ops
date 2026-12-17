@@ -10103,3 +10103,7 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] 2026-12-17 | **Life360** | Staff Software Engineer, Cloud, Direct Revenue | Remote, USA | Score: 3.5 | https://job-boards.greenhouse.io/life360/jobs/8986971002 <!-- NEW 2026-12-17 scout. Staff SWE Cloud. Remote US. AI Native team. -->
 - [ ] 2026-12-17 | **Life360** | Senior Staff AI Security Engineer, AI Platform | Remote, USA | Score: 3.5 | https://job-boards.greenhouse.io/life360/jobs/8950301002 <!-- NEW 2026-12-17 scout. Senior Staff AI Security. Remote US. AI Platform team. -->
 - [ ] 2026-12-17 | **Life360** | Senior Site Reliability Engineer II, Infrastructure | Remote, USA | Score: 3.5 | https://job-boards.greenhouse.io/life360/jobs/8976756002 <!-- NEW 2026-12-17 scout. Senior SRE Infrastructure. Remote US. -->
+
+- [ ] 2026-12-17 | **Anduril** | AI Engineer | Costa Mesa, CA | Score: TBD | https://boards.greenhouse.io/andurilindustries/jobs/5323334007 <!-- scout-quickcheck -->
+- [ ] 2026-12-17 | **Stability AI** | Senior Full Stack Engineer, Visual Research Product | North America (Remote) | Score: TBD | https://job-boards.greenhouse.io/stabilityai/jobs/5055166101 <!-- scout-quickcheck -->
+- [ ] 2026-12-17 | **Stability AI** | Staff Software Engineer, Data | Remote US | Score: TBD | https://job-boards.greenhouse.io/stabilityai/jobs/5018185101 <!-- scout-quickcheck -->
