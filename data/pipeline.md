@@ -10107,3 +10107,14 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] 2026-12-17 | **Anduril** | AI Engineer | Costa Mesa, CA | Score: TBD | https://boards.greenhouse.io/andurilindustries/jobs/5323334007 <!-- scout-quickcheck -->
 - [ ] 2026-12-17 | **Stability AI** | Senior Full Stack Engineer, Visual Research Product | North America (Remote) | Score: TBD | https://job-boards.greenhouse.io/stabilityai/jobs/5055166101 <!-- scout-quickcheck -->
 - [ ] 2026-12-17 | **Stability AI** | Staff Software Engineer, Data | Remote US | Score: TBD | https://job-boards.greenhouse.io/stabilityai/jobs/5018185101 <!-- scout-quickcheck -->
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5510980008 <!-- Anthropic: Staff+ Software Engineer, Developer Experience (San Francisco, CA | New York City, NY | Seattle, WA) | found 2026-12-18 -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5329101007?gh_jid=5329101007 <!-- Anduril: Senior Software Engineer, Tasking (Seattle, Washington, United States) | found 2026-12-18 -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5326317007?gh_jid=5326317007 <!-- Anduril: Staff Software Engineer, World Model  (Seattle, Washington, United States) | found 2026-12-18 -->
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5327597007 <!-- True Anomaly: Senior Technical Product Manager, Platform Engineering (Denver, CO; Long Beach, CA) | found 2026-12-18 -->
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/6288853004 <!-- Vercel: Software Engineer, Full-Stack (Hybrid - San Francisco, New York City) | found 2026-12-18 -->
+- [ ] https://www.samsara.com/company/careers/roles/8186992?gh_jid=8186992 <!-- Samsara: Senior Software Engineer II (Remote - SF Bay Area) | found 2026-12-18 -->
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8431751 <!-- Planet Labs: Software Engineer (United States, Remote) | found 2026-12-18 -->
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8438943 <!-- Planet Labs: Software Engineer (Canada, Remote) | found 2026-12-18 -->
+- [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems (United States, Remote) | found 2026-12-18 -->
+- [ ] https://job-boards.greenhouse.io/scaleai/jobs/4764248005 <!-- Scale AI: Senior Engineering Manager, Security Foundations (San Francisco, CA) | found 2026-12-18 -->
