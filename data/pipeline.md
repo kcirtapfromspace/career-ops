@@ -10119,3 +10119,5 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/planetlabs/jobs/8337787 <!-- Planet Labs: Staff Software Engineer, Cloud Systems (United States, Remote) | found 2026-12-18 -->
 - [ ] https://job-boards.greenhouse.io/scaleai/jobs/4764248005 <!-- Scale AI: Senior Engineering Manager, Security Foundations (San Francisco, CA) | found 2026-12-18 -->
 - [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5327759007 <!-- True Anomaly: Staff Software Engineer, Data Security (Denver, CO; Long Beach, CA; Washington, DC) | found 2026-12-18 -->
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5480866008 <!-- Anthropic: Engineering Manager, Access Programs (New York City, NY; San Francisco, CA; Seattle, WA) | found 2026-12-19 -->
