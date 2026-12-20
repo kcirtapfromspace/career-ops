@@ -10124,3 +10124,9 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 
 ## 2026-12-20 (scout)
 - [ ] https://jobs.lever.co/agiloft/5372c895-388d-4313-ba0c-bec4b4b2129f | Agiloft | Staff Data Engineer | 4.0/5 | US Remote
+
+## 2026-12-20 (quickcheck)
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007 <!-- Anduril: Field Software Engineer (Broomfield, CO; Fort Collins, CO) | found 2026-12-20 quickcheck -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322333007?gh_jid=5322333007 <!-- Anduril: Senior Software Engineer, Radar (Broomfield, CO; Fort Collins, CO) | found 2026-12-20 quickcheck -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 <!-- Anduril: Software Engineer, Radar (Broomfield, CO; Fort Collins, CO) | found 2026-12-20 quickcheck -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323791007?gh_jid=5323791007 <!-- Anduril: Senior Software Engineer, Rust (Broomfield, CO) | found 2026-12-20 quickcheck -->
