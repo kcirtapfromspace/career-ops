@@ -10121,3 +10121,6 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5327759007 <!-- True Anomaly: Staff Software Engineer, Data Security (Denver, CO; Long Beach, CA; Washington, DC) | found 2026-12-18 -->
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5480866008 <!-- Anthropic: Engineering Manager, Access Programs (New York City, NY; San Francisco, CA; Seattle, WA) | found 2026-12-19 -->
+
+## 2026-12-20 (scout)
+- [ ] https://jobs.lever.co/agiloft/5372c895-388d-4313-ba0c-bec4b4b2129f | Agiloft | Staff Data Engineer | 4.0/5 | US Remote
