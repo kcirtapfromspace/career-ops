@@ -10124,3 +10124,6 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 
 ## 2026-12-20 (scout)
 - [ ] https://jobs.lever.co/agiloft/5372c895-388d-4313-ba0c-bec4b4b2129f | Agiloft | Staff Data Engineer | 4.0/5 | US Remote
+
+## 2026-12-21 (quickcheck)
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5330567007?gh_jid=5330567007 | Anduril | Senior Software Engineer | Seattle, WA
