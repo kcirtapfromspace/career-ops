@@ -10131,3 +10131,19 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5332871007?gh_jid=5332871007 <!-- Anduril: Director, Software Engineering (Carbon) (Costa Mesa, California, United States; Seattle, Washington, United States) | found 2026-12-22 -->
 
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002 <!-- Databricks: Sr. Staff Certification Platform Engineer (United States) | found 2026-12-22 -->
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335058007?gh_jid=5335058007 | Anduril | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007 | Anduril | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335024007?gh_jid=5335024007 | Anduril | Senior Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335110007?gh_jid=5335110007 | Anduril | Senior Scientific Software Engineer | Broomfield, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335111007?gh_jid=5335111007 | Anduril | Senior Software Engineer, Air & Missile Defense | Broomfield, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335023007?gh_jid=5335023007 | Anduril | Senior Software Engineer, Battlespace Awareness | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335021007?gh_jid=5335021007 | Anduril | Senior Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335115007?gh_jid=5335115007 | Anduril | Senior Software Engineer, C++ | Broomfield, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335114007?gh_jid=5335114007 | Anduril | Senior Software Engineer, C++ | Broomfield, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335020007?gh_jid=5335020007 | Anduril | Senior Software Engineer, Target Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007 | Anduril | Software Engineer, Battlespace Awareness | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335070007?gh_jid=5335070007 | Anduril | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335050007?gh_jid=5335050007 | Anduril | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007 | Anduril | Software Engineer, Sensor Fusion | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007 | Anduril | Software Engineer, Target Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007 | Anduril | Software Engineer, Tracking | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
