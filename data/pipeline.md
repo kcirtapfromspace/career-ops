@@ -10127,3 +10127,5 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 
 ## 2026-12-21 (quickcheck)
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5330567007?gh_jid=5330567007 | Anduril | Senior Software Engineer | Seattle, WA
+
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5332871007?gh_jid=5332871007 <!-- Anduril: Director, Software Engineering (Carbon) (Costa Mesa, California, United States; Seattle, Washington, United States) | found 2026-12-22 -->
