@@ -10131,3 +10131,21 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5332871007?gh_jid=5332871007 <!-- Anduril: Director, Software Engineering (Carbon) (Costa Mesa, California, United States; Seattle, Washington, United States) | found 2026-12-22 -->
 
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002 <!-- Databricks: Sr. Staff Certification Platform Engineer (United States) | found 2026-12-22 -->
+
+## 2026-12-23 (scout — 16 new matches)
+- [ ] https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386 | Snowflake | Senior Manager, Data Engineering | 4.4/5 | Remote (Menlo Park listing) | $250K–$359K
+- [ ] https://jobs.ashbyhq.com/snowflake/adcfbd9c-cd74-42a8-93ba-f0109d8b08f9 | Snowflake | Software Engineering Manager - Data Lake | 4.2/5 | Remote (Bellevue WA listing) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/hex/f9df9afb-12a7-4302-a1b1-8cb9ad85dbdf | Hex | Staff Software Engineer, Infrastructure | 4.2/5 | Remote - US | $246K–$329K
+- [ ] https://jobs.ashbyhq.com/snowflake/35dfd8bf-a458-4c9c-a5d2-0b5d487b9640 | Snowflake | Staff Software Engineer - Ingestion | 4.1/5 | Remote (Bellevue WA listing) | $200K–$287K
+- [ ] https://jobs.ashbyhq.com/snowflake/3744bda5-c74a-4fa0-abb2-73da7fcfef09 | Snowflake | Senior Software Engineer - Snowflake Feature Store | 3.9/5 | Remote (Bellevue WA listing) | $200K–$287K
+- [ ] https://jobs.ashbyhq.com/pinecone/8beaa81a-20be-4b3c-a38c-b85d13bf1df9 | Pinecone | Senior/Staff Software Engineer, Search & Retrieval Infrastructure | 3.9/5 | New York City (remote) | $190K–$270K
+- [ ] https://jobs.ashbyhq.com/snowflake/793c235b-1ec5-49af-9b63-0e39340f693f | Snowflake | Engineering Manager - Snowpark | 3.8/5 | Remote (Bellevue WA listing) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/snowflake/a1f1779b-464c-48f6-a664-56314825c8ac | Snowflake | Staff Software Engineer, Cortex AI Search Infrastructure | 3.8/5 | Remote (Menlo Park listing) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/decagon/97f14fcf-d8ff-41b2-9108-d35ddd9f595e | Decagon | Senior Software Engineer, Data Infrastructure | 3.8/5 | San Francisco; New York City | $200K–$400K
+- [ ] https://jobs.ashbyhq.com/hex/776e8604-28c4-4532-8830-71377040831d | Hex | Engineering Lead | 3.7/5 | San Francisco (remote) | $221K–$295K
+- [ ] https://jobs.ashbyhq.com/snowflake/9303d19f-cf79-4ec3-a071-23130e0f76d4 | Snowflake | Staff Software Engineer, Continuous Integration | 3.7/5 | Remote (Bellevue WA listing) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/snowflake/57131f28-cdf8-4776-aa87-8f9339e494ab | Snowflake | Staff Software Engineer - Compiler & Spark Runtime | 3.7/5 | Remote (Menlo Park/Bellevue) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/snowflake/819f71d8-ee5f-429b-948d-46669a760edb | Snowflake | Engineering Manager/Tech Lead Manager - Runtime Engineering | 3.6/5 | Remote (Menlo Park/Bellevue) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/snowflake/22344641-a2c9-4b19-8068-c6e0e80ac4e1 | Snowflake | Engineering Manager - Cloud Efficiency | 3.6/5 | Remote (Bellevue WA listing) | $236K–$339K
+- [ ] https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2 | Ramp | Senior Software Engineer, Product Foundations | 3.6/5 | Remote (US) | $204K–$280K
+- [ ] https://jobs.ashbyhq.com/snowflake/768bc008-b6a6-4b1d-a8ac-3d44d052d6ba | Snowflake | Staff Software Engineer - Unistore | 3.5/5 | Remote (Menlo Park listing) | $236K–$339K
