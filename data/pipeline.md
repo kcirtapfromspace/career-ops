@@ -10166,3 +10166,10 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007 | Anduril | Software Engineer, Sensor Fusion | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007 | Anduril | Software Engineer, Target Tracking | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007 | Anduril | Software Engineer, Tracking | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007 | Anduril | Field Software Engineer | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5322333007?gh_jid=5322333007 | Anduril | Senior Software Engineer, Radar | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5323791007?gh_jid=5323791007 | Anduril | Senior Software Engineer, Rust | unscored | Broomfield, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007 | Anduril | Software Engineer | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 | Anduril | Software Engineer, Radar | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
+- [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007 | Anduril | Software Engineer, Rust | unscored | Broomfield, Colorado, United States
+- [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5314601007 | True Anomaly | Engineering Manager, FPGA | unscored | Denver, CO; Long Beach, CA
