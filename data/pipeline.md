@@ -10173,3 +10173,18 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007 | Anduril | Software Engineer, Radar | unscored | Broomfield, Colorado, United States; Fort Collins, Colorado, United States
 - [ ] https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007 | Anduril | Software Engineer, Rust | unscored | Broomfield, Colorado, United States
 - [ ] https://job-boards.greenhouse.io/trueanomalyinc/jobs/5314601007 | True Anomaly | Engineering Manager, FPGA | unscored | Denver, CO; Long Beach, CA
+
+<!-- scout-quickcheck 2026-12-25 — 13 new -->
+- https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007   <!-- Samsara: Director, GTM AI Engineering | Remote - US -->
+- https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693   <!-- Samsara: Manager II, Software Engineering | Remote - US -->
+- https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645   <!-- Samsara: Software Engineer II | Remote - US -->
+- https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814   <!-- Samsara: Software Engineer II | Remote - Canada -->
+- https://www.samsara.com/company/careers/roles/8412863?gh_jid=8412863   <!-- Samsara: Sr. Software Engineer I | Remote - Canada -->
+- https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175   <!-- Samsara: Sr. Software Engineer I | Remote - US -->
+- https://www.zipline.com/open-roles/8196248003?gh_jid=8196248003   <!-- Zipline: AI Tooling Software Engineer - Data Platform, Autonomy | South San Francisco, California, USA -->
+- https://www.zipline.com/open-roles/8111582003?gh_jid=8111582003   <!-- Zipline: Senior/Staff Cloud Infrastructure Engineer | South San Francisco, California, USA -->
+- https://www.zipline.com/open-roles/8040735003?gh_jid=8040735003   <!-- Zipline: Software Engineer, Production Test | South San Francisco, California, USA -->
+- https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003   <!-- Zipline: Sr. Client Platform Engineer | South San Francisco, California, USA -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002   <!-- Databricks: Senior Software Engineer, Digital Employee Experience | San Francisco, California -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002   <!-- Databricks: Senior Staff Software Engineer, AI Runtime | Mountain View, California; San Francisco, California -->
+- https://databricks.com/company/careers/open-positions/job?gh_jid=8961261002   <!-- Databricks: Sr. Engineering Manager - Notebook Foundations | San Francisco, California -->
