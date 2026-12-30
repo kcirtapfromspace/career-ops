@@ -10191,3 +10191,8 @@ https://job-boards.greenhouse.io/life360/jobs/8895033002
 <!-- Scout: 2026-12-29 PM quickcheck — 2 borderline new (36 Greenhouse boards). Anduril Radar Systems prod SWE x2, Fort Collins CO (~65 mi from Denver). Dead boards: Speechmatics, GetYourGuide, Dagster (404). -->
 - https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007   <!-- Anduril: Production Software Engineer, Radar Systems | Fort Collins, CO -->
 - https://boards.greenhouse.io/andurilindustries/jobs/5338886007?gh_jid=5338886007   <!-- Anduril: Senior Production Software Engineer, Radar Systems | Fort Collins, CO -->
+<!-- Scout: 2026-12-30 midday quickcheck — 4 new Anduril (Broomfield/Fort Collins CO). Dead boards: Speechmatics, GetYourGuide, Dagster. -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007   <!-- Anduril: Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007   <!-- Anduril: Senior Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5340400007?gh_jid=5340400007   <!-- Anduril: Staff Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States -->
+- https://boards.greenhouse.io/andurilindustries/jobs/5340401007?gh_jid=5340401007   <!-- Anduril: Staff Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States -->
